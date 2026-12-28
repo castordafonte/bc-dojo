@@ -282,8 +282,8 @@ codeunit 88102 "DOJ Exercise Checks"
         PurchRcptHeader.SetRange(SystemCreatedBy, UserSecurityId());
         PurchRcptHeader.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
         PurchRcptHeader.SetFilter("Order No.", '<>%1', '');
-        if not AddRecordCheck(OrderReceivedTxt, PurchRcptHeader.FindLast(), PurchRcptHeader."Order No.")then exit;
-        OrderNo:=PurchRcptHeader."Order No.";
+        if not AddRecordCheck(OrderReceivedTxt, PurchRcptHeader.FindLast(), PurchRcptHeader."Order No.") then exit;
+        OrderNo := PurchRcptHeader."Order No.";
         PurchRcptHeader.SetRange("Order No.", OrderNo);
         AddCheck(ReceivedInPartsTxt, PurchRcptHeader.Count() > 1);
         PurchInvHeader.SetRange(SystemCreatedBy, UserSecurityId());
@@ -298,7 +298,7 @@ codeunit 88102 "DOJ Exercise Checks"
         VendorLedgerEntry.SetRange(SystemCreatedBy, UserSecurityId());
         VendorLedgerEntry.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
         VendorLedgerEntry.SetRange("Document Type", VendorLedgerEntry."Document Type"::Payment);
-        if not AddRecordCheck(VendorPaymentPostedTxt, VendorLedgerEntry.FindLast(), VendorLedgerEntry."Document No.")then exit;
+        if not AddRecordCheck(VendorPaymentPostedTxt, VendorLedgerEntry.FindLast(), VendorLedgerEntry."Document No.") then exit;
         AddCheck(VendorEntryClosedTxt, not VendorLedgerEntry.Open);
         AddCheck(AppliedToInvoiceTxt, IsAppliedToPurchaseInvoice(VendorLedgerEntry));
     end;
@@ -309,7 +309,7 @@ codeunit 88102 "DOJ Exercise Checks"
     begin
         BankAccountStatement.SetRange(SystemCreatedBy, UserSecurityId());
         BankAccountStatement.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
-        if not AddRecordCheck(BankReconciliationPostedTxt, BankAccountStatement.FindLast(), BankAccountStatement."Bank Account No." + ' ' + BankAccountStatement."Statement No.")then exit;
+        if not AddRecordCheck(BankReconciliationPostedTxt, BankAccountStatement.FindLast(), BankAccountStatement."Bank Account No." + ' ' + BankAccountStatement."Statement No.") then exit;
         BankAccountStatementLine.SetRange("Bank Account No.", BankAccountStatement."Bank Account No.");
         BankAccountStatementLine.SetRange("Statement No.", BankAccountStatement."Statement No.");
         BankAccountStatementLine.SetFilter("Applied Entries", '>%1', 0);
@@ -327,11 +327,11 @@ codeunit 88102 "DOJ Exercise Checks"
         DefaultDimension.SetRange("Table ID", Database::Customer);
         DefaultDimension.SetFilter("No.", '<>%1', '');
         DefaultDimension.SetRange("Value Posting", DefaultDimension."Value Posting"::"Code Mandatory");
-        if not AddRecordCheck(MandatoryDimensionTxt, DefaultDimension.FindLast(), DefaultDimension."No." + ' ' + DefaultDimension."Dimension Code")then exit;
+        if not AddRecordCheck(MandatoryDimensionTxt, DefaultDimension.FindLast(), DefaultDimension."No." + ' ' + DefaultDimension."Dimension Code") then exit;
         SalesInvoiceHeader.SetRange(SystemCreatedBy, UserSecurityId());
         SalesInvoiceHeader.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
         SalesInvoiceHeader.SetRange("Bill-to Customer No.", DefaultDimension."No.");
-        if not AddCheck(InvoiceForCustomerTxt, SalesInvoiceHeader.FindLast())then exit;
+        if not AddCheck(InvoiceForCustomerTxt, SalesInvoiceHeader.FindLast()) then exit;
         AddCheck(InvoiceHasDimensionTxt, DimensionSetEntry.Get(SalesInvoiceHeader."Dimension Set ID", DefaultDimension."Dimension Code"));
     end;
     local procedure CheckPostVATSettlement()
@@ -344,16 +344,20 @@ codeunit 88102 "DOJ Exercise Checks"
         GLRegister.SetRange(SystemCreatedBy, UserSecurityId());
         GLRegister.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
         GLRegister.SetRange("Source Code", SourceCodeSetup."VAT Settlement");
-        if not AddRecordCheck(VATSettlementPostedTxt, (SourceCodeSetup."VAT Settlement" <> '') and GLRegister.FindLast(), Format(GLRegister."No."))then exit;
+        if not AddRecordCheck(VATSettlementPostedTxt, (SourceCodeSetup."VAT Settlement" <> '') and GLRegister.FindLast(), Format(GLRegister."No.")) then exit;
         VATEntry.SetRange("Entry No.", GLRegister."From VAT Entry No.", GLRegister."To VAT Entry No.");
         VATEntry.SetRange(Type, VATEntry.Type::Settlement);
         AddCheck(VATEntriesSettledTxt, (GLRegister."From VAT Entry No." <> 0) and not VATEntry.IsEmpty());
     end;
-    local procedure IsAppliedToPurchaseInvoice(VendorLedgerEntry: Record "Vendor Ledger Entry"): Boolean var
+    local procedure IsAppliedToPurchaseInvoice(VendorLedgerEntry: Record "Vendor Ledger Entry"): Boolean
+    var
         InvoiceVendorLedgerEntry: Record "Vendor Ledger Entry";
     begin
         // The entry posted last closes the other one, so the link can point in either direction.
-        if VendorLedgerEntry."Closed by Entry No." <> 0 then if InvoiceVendorLedgerEntry.Get(VendorLedgerEntry."Closed by Entry No.")then if InvoiceVendorLedgerEntry."Document Type" = InvoiceVendorLedgerEntry."Document Type"::Invoice then exit(true);
+        if VendorLedgerEntry."Closed by Entry No." <> 0 then
+            if InvoiceVendorLedgerEntry.Get(VendorLedgerEntry."Closed by Entry No.") then
+                if InvoiceVendorLedgerEntry."Document Type" = InvoiceVendorLedgerEntry."Document Type"::Invoice then
+                    exit(true);
         InvoiceVendorLedgerEntry.Reset();
         InvoiceVendorLedgerEntry.SetRange("Closed by Entry No.", VendorLedgerEntry."Entry No.");
         InvoiceVendorLedgerEntry.SetRange("Document Type", InvoiceVendorLedgerEntry."Document Type"::Invoice);

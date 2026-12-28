@@ -86,8 +86,8 @@ codeunit 88101 "DOJ Exercise Catalog"
         Exercise::"Set Up Customer Posting Group": SecondPracticePageId:=Page::"Customer List";
         Exercise::"Set Up VAT Posting": SecondPracticePageId:=Page::"VAT Product Posting Groups";
         Exercise::"Close Income Statement": PracticeReportId:=Report::"Close Income Statement";
-        Exercise::"Make Dimension Mandatory": SecondPracticePageId:=Page::"Sales Invoice List";
-        Exercise::"Post VAT Settlement": PracticeReportId:=Report::"Calc. and Post VAT Settlement";
+        Exercise::"Make Dimension Mandatory": SecondPracticePageId := Page::"Sales Invoice List";
+        Exercise::"Post VAT Settlement": PracticeReportId := Report::"Calc. and Post VAT Settlement";
         end;
     end;
     /// <summary>
