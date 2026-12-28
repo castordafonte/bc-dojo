@@ -1533,6 +1533,136 @@
           <note from="Developer" annotates="general" priority="2">ESP="Dojo"</note>
           <note from="Xliff Generator" annotates="general" priority="3">PermissionSet DOJ Dojo - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 1804709382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Receive a purchase order in two parts</source><target state="translated">Recibir un pedido de compra en dos veces</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Recibir un pedido de compra en dos veces"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Receive Order in Two Parts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 2149473494 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pay a vendor invoice</source><target state="translated">Pagar una factura de proveedor</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pagar una factura de proveedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Apply Vendor Payment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 831558131 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reconcile a bank account</source><target state="translated">Conciliar una cuenta bancaria</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Conciliar una cuenta bancaria"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Reconcile Bank Account - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 759561551 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Make a dimension mandatory</source><target state="translated">Hacer obligatoria una dimensión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Hacer obligatoria una dimensión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Make Dimension Mandatory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 760330546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post the VAT settlement</source><target state="translated">Registrar la liquidación de IVA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Registrar la liquidación de IVA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Post VAT Settlement - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 426131984" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A delivery arrives incomplete. Receive part of a purchase order, receive the rest later and invoice the same order.</source><target state="translated">Una entrega llega incompleta. Reciba parte de un pedido de compra, reciba el resto más tarde y facture el mismo pedido.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Una entrega llega incompleta. Reciba parte de un pedido de compra, reciba el resto más tarde y facture el mismo pedido."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ReceiveInTwoPartsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 2047037305" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the purchase order set Qty. to Receive below the quantity and post only the receipt. Post the second receipt and then the invoice, with the Vendor Invoice No. filled in.</source><target state="translated">En el pedido de compra ponga una Cantidad a recibir menor que la cantidad y registre solo la recepción. Registre la segunda recepción y después la factura, con el Nº factura proveedor relleno.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="En el pedido de compra ponga una Cantidad a recibir menor que la cantidad y registre solo la recepción. Registre la segunda recepción y después la factura, con el Nº factura proveedor relleno."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ReceiveInTwoPartsHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1668766262" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pay an open vendor invoice. Post the payment in the payment journal and apply it to the invoice so that both entries are closed.</source><target state="translated">Pague una factura de proveedor pendiente. Registre el pago en el diario de pagos y liquídelo contra la factura para que ambos movimientos queden cerrados.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pague una factura de proveedor pendiente. Registre el pago en el diario de pagos y liquídelo contra la factura para que ambos movimientos queden cerrados."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ApplyVendorPaymentTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 4030825083" size-unit="char" translate="yes" xml:space="preserve">
+          <source>In the journal line use Document Type Payment, Account Type Vendor and the vendor number. Then choose Apply Entries, select the invoice and choose Set Applies-to ID before you post.</source><target state="translated">En la línea del diario use Tipo documento Pago, Tipo mov. Proveedor y el número de proveedor. Después elija Liquidar movs., seleccione la factura y pulse Marcar id. de liquidación antes de registrar.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="En la línea del diario use Tipo documento Pago, Tipo mov. Proveedor y el número de proveedor. Después elija Liquidar movs., seleccione la factura y pulse Marcar id. de liquidación antes de registrar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ApplyVendorPaymentHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1505807691" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reconcile a bank account: enter the statement date and ending balance, match at least one statement line with a bank ledger entry and post the reconciliation.</source><target state="translated">Concilie una cuenta bancaria: indique la fecha y el saldo final del extracto, relacione al menos una línea del extracto con un movimiento de banco y registre la conciliación.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Concilie una cuenta bancaria: indique la fecha y el saldo final del extracto, relacione al menos una línea del extracto con un movimiento de banco y registre la conciliación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ReconcileBankAccountTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 207586086" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the Bank Account Reconciliations page choose New, pick the bank account, choose Suggest Lines, match the lines until the difference is zero and choose Post.</source><target state="translated">En la página Conciliaciones bancarias elija Nuevo, seleccione el banco, elija Proponer líneas, relacione las líneas hasta que la diferencia sea cero y elija Registrar.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="En la página Conciliaciones bancarias elija Nuevo, seleccione el banco, elija Proponer líneas, relacione las líneas hasta que la diferencia sea cero y elija Registrar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ReconcileBankAccountHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 286167415" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No sale to a customer may be posted without a dimension value. Set a default dimension with mandatory value on the customer, and post a sales invoice to that customer.</source><target state="translated">Ninguna venta a un cliente puede registrarse sin un valor de dimensión. Configure en el cliente una dimensión predeterminada con valor obligatorio y registre una factura de venta a ese cliente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ninguna venta a un cliente puede registrarse sin un valor de dimensión. Configure en el cliente una dimensión predeterminada con valor obligatorio y registre una factura de venta a ese cliente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType MakeDimensionMandatoryTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1523132338" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the customer card choose Dimensions, add a line with Value Posting set to Code Mandatory, and then fill in the dimension value on the sales invoice before you post it.</source><target state="translated">En la ficha del cliente elija Dimensiones, añada una línea con Registro valor en Código obligatorio y rellene el valor de la dimensión en la factura de venta antes de registrarla.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="En la ficha del cliente elija Dimensiones, añada una línea con Registro valor en Código obligatorio y rellene el valor de la dimensión en la factura de venta antes de registrarla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType MakeDimensionMandatoryHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1091096074" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The VAT period is over. Calculate and post the VAT settlement, so that the open VAT entries are closed against the settlement account.</source><target state="translated">Ha terminado el periodo de IVA. Calcule y registre la liquidación de IVA para que los movimientos de IVA pendientes se cierren contra la cuenta de liquidación.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha terminado el periodo de IVA. Calcule y registre la liquidación de IVA para que los movimientos de IVA pendientes se cierren contra la cuenta de liquidación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType PostVATSettlementTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 3994640959" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run the batch job from its link on the practice step. Fill in the dates, the document number and the settlement account, and turn on Post. Without Post it only prints a test report.</source><target state="translated">Ejecute el proceso desde su enlace en el paso de práctica. Rellene las fechas, el número de documento y la cuenta de liquidación, y active Registrar. Sin Registrar solo imprime un informe de prueba.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecute el proceso desde su enlace en el paso de práctica. Rellene las fechas, el número de documento y la cuenta de liquidación, y active Registrar. Sin Registrar solo imprime un informe de prueba."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType PostVATSettlementHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3110339291" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You received a purchase order</source><target state="translated">Ha recibido un pedido de compra</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha recibido un pedido de compra"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType OrderReceivedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2760756360" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It was received in two or more parts</source><target state="translated">Se ha recibido en dos o más veces</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Se ha recibido en dos o más veces"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType ReceivedInPartsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1448638545" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a vendor payment</source><target state="translated">Ha registrado un pago a proveedor</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado un pago a proveedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType VendorPaymentPostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1127591102" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Its vendor entry is closed</source><target state="translated">Su movimiento de proveedor está cerrado</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Su movimiento de proveedor está cerrado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType VendorEntryClosedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 64436300" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a bank account reconciliation</source><target state="translated">Ha registrado una conciliación bancaria</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado una conciliación bancaria"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType BankReconciliationPostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2085885234" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a statement line matched with a bank ledger entry</source><target state="translated">Tiene una línea de extracto relacionada con un movimiento de banco</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene una línea de extracto relacionada con un movimiento de banco"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasMatchedLineTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3520593409" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You made a dimension mandatory for a customer</source><target state="translated">Ha hecho obligatoria una dimensión para un cliente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha hecho obligatoria una dimensión para un cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType MandatoryDimensionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3965896650" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a sales invoice to that customer</source><target state="translated">Ha registrado una factura de venta a ese cliente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado una factura de venta a ese cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType InvoiceForCustomerTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1618295037" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The invoice has a value for that dimension</source><target state="translated">La factura tiene un valor en esa dimensión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="La factura tiene un valor en esa dimensión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType InvoiceHasDimensionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3694814097" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a VAT settlement</source><target state="translated">Ha registrado una liquidación de IVA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado una liquidación de IVA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType VATSettlementPostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1929652934" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It settled VAT entries</source><target state="translated">Ha liquidado movimientos de IVA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha liquidado movimientos de IVA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType VATEntriesSettledTxt</note>
+        </trans-unit>
       </group>
     </body>
   </file>

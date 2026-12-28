@@ -27,6 +27,10 @@ enum 88101 "DOJ Exercise"
     {
     Caption = 'Ship and invoice a sales order', Comment = 'ESP="Enviar y facturar un pedido de venta"';
     }
+    value(14; "Receive Order in Two Parts")
+    {
+    Caption = 'Receive a purchase order in two parts', Comment = 'ESP="Recibir un pedido de compra en dos veces"';
+    }
     value(20; "Apply Customer Payment")
     {
     Caption = 'Apply a customer payment', Comment = 'ESP="Liquidar un cobro de cliente"';
@@ -38,6 +42,14 @@ enum 88101 "DOJ Exercise"
     value(22; "Cancel Posted Invoice")
     {
     Caption = 'Cancel a posted sales invoice', Comment = 'ESP="Cancelar una factura de venta registrada"';
+    }
+    value(23; "Apply Vendor Payment")
+    {
+    Caption = 'Pay a vendor invoice', Comment = 'ESP="Pagar una factura de proveedor"';
+    }
+    value(25; "Reconcile Bank Account")
+    {
+    Caption = 'Reconcile a bank account', Comment = 'ESP="Conciliar una cuenta bancaria"';
     }
     value(30; "Set Up Gen. Posting")
     {
@@ -51,6 +63,10 @@ enum 88101 "DOJ Exercise"
     {
     Caption = 'Set up a VAT posting combination', Comment = 'ESP="Configurar una combinación de IVA"';
     }
+    value(33; "Make Dimension Mandatory")
+    {
+    Caption = 'Make a dimension mandatory', Comment = 'ESP="Hacer obligatoria una dimensión"';
+    }
     value(40; "Close Fiscal Year")
     {
     Caption = 'Close a fiscal year', Comment = 'ESP="Cerrar un ejercicio contable"';
@@ -58,5 +74,9 @@ enum 88101 "DOJ Exercise"
     value(41; "Close Income Statement")
     {
     Caption = 'Close the income statement', Comment = 'ESP="Cerrar las cuentas de resultados"';
+    }
+    value(42; "Post VAT Settlement")
+    {
+    Caption = 'Post the VAT settlement', Comment = 'ESP="Registrar la liquidación de IVA"';
     }
 }

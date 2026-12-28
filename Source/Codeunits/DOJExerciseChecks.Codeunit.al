@@ -35,6 +35,17 @@ codeunit 88102 "DOJ Exercise Checks"
     VATPostingSetupCreatedTxt: Label 'You created a VAT posting setup combination', Comment = 'ESP="Ha creado una combinación de configuración de IVA"';
     FiscalYearClosedTxt: Label 'You closed a fiscal year', Comment = 'ESP="Ha cerrado un ejercicio contable"';
     ClosingEntriesPostedTxt: Label 'You posted the closing entries of the income statement', Comment = 'ESP="Ha registrado los movimientos de cierre de resultados"';
+    OrderReceivedTxt: Label 'You received a purchase order', Comment = 'ESP="Ha recibido un pedido de compra"';
+    ReceivedInPartsTxt: Label 'It was received in two or more parts', Comment = 'ESP="Se ha recibido en dos o más veces"';
+    VendorPaymentPostedTxt: Label 'You posted a vendor payment', Comment = 'ESP="Ha registrado un pago a proveedor"';
+    VendorEntryClosedTxt: Label 'Its vendor entry is closed', Comment = 'ESP="Su movimiento de proveedor está cerrado"';
+    BankReconciliationPostedTxt: Label 'You posted a bank account reconciliation', Comment = 'ESP="Ha registrado una conciliación bancaria"';
+    HasMatchedLineTxt: Label 'It has a statement line matched with a bank ledger entry', Comment = 'ESP="Tiene una línea de extracto relacionada con un movimiento de banco"';
+    MandatoryDimensionTxt: Label 'You made a dimension mandatory for a customer', Comment = 'ESP="Ha hecho obligatoria una dimensión para un cliente"';
+    InvoiceForCustomerTxt: Label 'You posted a sales invoice to that customer', Comment = 'ESP="Ha registrado una factura de venta a ese cliente"';
+    InvoiceHasDimensionTxt: Label 'The invoice has a value for that dimension', Comment = 'ESP="La factura tiene un valor en esa dimensión"';
+    VATSettlementPostedTxt: Label 'You posted a VAT settlement', Comment = 'ESP="Ha registrado una liquidación de IVA"';
+    VATEntriesSettledTxt: Label 'It settled VAT entries', Comment = 'ESP="Ha liquidado movimientos de IVA"';
     HasValueLbl: Label 'It has a value in %1', Comment = 'ESP="Tiene valor en %1", %1 = Field caption';
     SetupHasValueLbl: Label 'The setup has a value in %1', Comment = 'ESP="La configuración tiene valor en %1", %1 = Field caption';
     RecordLbl: Label '%1: %2', Locked = true;
@@ -63,6 +74,11 @@ codeunit 88102 "DOJ Exercise Checks"
         Exercise::"Set Up VAT Posting": CheckSetUpVATPosting();
         Exercise::"Close Fiscal Year": CheckCloseFiscalYear();
         Exercise::"Close Income Statement": CheckCloseIncomeStatement();
+        Exercise::"Receive Order in Two Parts": CheckReceiveInTwoParts();
+        Exercise::"Apply Vendor Payment": CheckApplyVendorPayment();
+        Exercise::"Reconcile Bank Account": CheckReconcileBankAccount();
+        Exercise::"Make Dimension Mandatory": CheckMakeDimensionMandatory();
+        Exercise::"Post VAT Settlement": CheckPostVATSettlement();
         end;
         CheckBuffer.Copy(TempCheckBuffer, true);
         TempCheckBuffer.SetRange(Passed, false);
@@ -256,6 +272,92 @@ codeunit 88102 "DOJ Exercise Checks"
         if not AddRecordCheck(ClosingEntriesPostedTxt, (SourceCodeSetup."Close Income Statement" <> '') and GLRegister.FindLast(), Format(GLRegister."No."))then exit;
         if GLEntry.Get(GLRegister."From Entry No.")then;
         AddCheck(OnClosingDateTxt, (GLEntry."Posting Date" <> 0D) and (GLEntry."Posting Date" = ClosingDate(GLEntry."Posting Date")));
+    end;
+    local procedure CheckReceiveInTwoParts()
+    var
+        PurchRcptHeader: Record "Purch. Rcpt. Header";
+        PurchInvHeader: Record "Purch. Inv. Header";
+        OrderNo: Code[20];
+    begin
+        PurchRcptHeader.SetRange(SystemCreatedBy, UserSecurityId());
+        PurchRcptHeader.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
+        PurchRcptHeader.SetFilter("Order No.", '<>%1', '');
+        if not AddRecordCheck(OrderReceivedTxt, PurchRcptHeader.FindLast(), PurchRcptHeader."Order No.")then exit;
+        OrderNo:=PurchRcptHeader."Order No.";
+        PurchRcptHeader.SetRange("Order No.", OrderNo);
+        AddCheck(ReceivedInPartsTxt, PurchRcptHeader.Count() > 1);
+        PurchInvHeader.SetRange(SystemCreatedBy, UserSecurityId());
+        PurchInvHeader.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
+        PurchInvHeader.SetRange("Order No.", OrderNo);
+        AddCheck(OrderInvoicedTxt, not PurchInvHeader.IsEmpty());
+    end;
+    local procedure CheckApplyVendorPayment()
+    var
+        VendorLedgerEntry: Record "Vendor Ledger Entry";
+    begin
+        VendorLedgerEntry.SetRange(SystemCreatedBy, UserSecurityId());
+        VendorLedgerEntry.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
+        VendorLedgerEntry.SetRange("Document Type", VendorLedgerEntry."Document Type"::Payment);
+        if not AddRecordCheck(VendorPaymentPostedTxt, VendorLedgerEntry.FindLast(), VendorLedgerEntry."Document No.")then exit;
+        AddCheck(VendorEntryClosedTxt, not VendorLedgerEntry.Open);
+        AddCheck(AppliedToInvoiceTxt, IsAppliedToPurchaseInvoice(VendorLedgerEntry));
+    end;
+    local procedure CheckReconcileBankAccount()
+    var
+        BankAccountStatement: Record "Bank Account Statement";
+        BankAccountStatementLine: Record "Bank Account Statement Line";
+    begin
+        BankAccountStatement.SetRange(SystemCreatedBy, UserSecurityId());
+        BankAccountStatement.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
+        if not AddRecordCheck(BankReconciliationPostedTxt, BankAccountStatement.FindLast(), BankAccountStatement."Bank Account No." + ' ' + BankAccountStatement."Statement No.")then exit;
+        BankAccountStatementLine.SetRange("Bank Account No.", BankAccountStatement."Bank Account No.");
+        BankAccountStatementLine.SetRange("Statement No.", BankAccountStatement."Statement No.");
+        BankAccountStatementLine.SetFilter("Applied Entries", '>%1', 0);
+        AddCheck(HasMatchedLineTxt, not BankAccountStatementLine.IsEmpty());
+    end;
+    local procedure CheckMakeDimensionMandatory()
+    var
+        DefaultDimension: Record "Default Dimension";
+        SalesInvoiceHeader: Record "Sales Invoice Header";
+        DimensionSetEntry: Record "Dimension Set Entry";
+    begin
+        // The default dimension may already exist and only have its value posting changed, so modifications count.
+        DefaultDimension.SetRange(SystemModifiedBy, UserSecurityId());
+        DefaultDimension.SetFilter(SystemModifiedAt, '>=%1', StartedAt);
+        DefaultDimension.SetRange("Table ID", Database::Customer);
+        DefaultDimension.SetFilter("No.", '<>%1', '');
+        DefaultDimension.SetRange("Value Posting", DefaultDimension."Value Posting"::"Code Mandatory");
+        if not AddRecordCheck(MandatoryDimensionTxt, DefaultDimension.FindLast(), DefaultDimension."No." + ' ' + DefaultDimension."Dimension Code")then exit;
+        SalesInvoiceHeader.SetRange(SystemCreatedBy, UserSecurityId());
+        SalesInvoiceHeader.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
+        SalesInvoiceHeader.SetRange("Bill-to Customer No.", DefaultDimension."No.");
+        if not AddCheck(InvoiceForCustomerTxt, SalesInvoiceHeader.FindLast())then exit;
+        AddCheck(InvoiceHasDimensionTxt, DimensionSetEntry.Get(SalesInvoiceHeader."Dimension Set ID", DefaultDimension."Dimension Code"));
+    end;
+    local procedure CheckPostVATSettlement()
+    var
+        SourceCodeSetup: Record "Source Code Setup";
+        GLRegister: Record "G/L Register";
+        VATEntry: Record "VAT Entry";
+    begin
+        SourceCodeSetup.Get();
+        GLRegister.SetRange(SystemCreatedBy, UserSecurityId());
+        GLRegister.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
+        GLRegister.SetRange("Source Code", SourceCodeSetup."VAT Settlement");
+        if not AddRecordCheck(VATSettlementPostedTxt, (SourceCodeSetup."VAT Settlement" <> '') and GLRegister.FindLast(), Format(GLRegister."No."))then exit;
+        VATEntry.SetRange("Entry No.", GLRegister."From VAT Entry No.", GLRegister."To VAT Entry No.");
+        VATEntry.SetRange(Type, VATEntry.Type::Settlement);
+        AddCheck(VATEntriesSettledTxt, (GLRegister."From VAT Entry No." <> 0) and not VATEntry.IsEmpty());
+    end;
+    local procedure IsAppliedToPurchaseInvoice(VendorLedgerEntry: Record "Vendor Ledger Entry"): Boolean var
+        InvoiceVendorLedgerEntry: Record "Vendor Ledger Entry";
+    begin
+        // The entry posted last closes the other one, so the link can point in either direction.
+        if VendorLedgerEntry."Closed by Entry No." <> 0 then if InvoiceVendorLedgerEntry.Get(VendorLedgerEntry."Closed by Entry No.")then if InvoiceVendorLedgerEntry."Document Type" = InvoiceVendorLedgerEntry."Document Type"::Invoice then exit(true);
+        InvoiceVendorLedgerEntry.Reset();
+        InvoiceVendorLedgerEntry.SetRange("Closed by Entry No.", VendorLedgerEntry."Entry No.");
+        InvoiceVendorLedgerEntry.SetRange("Document Type", InvoiceVendorLedgerEntry."Document Type"::Invoice);
+        exit((VendorLedgerEntry."Entry No." <> 0) and not InvoiceVendorLedgerEntry.IsEmpty());
     end;
     local procedure IsAppliedToInvoice(CustLedgerEntry: Record "Cust. Ledger Entry"): Boolean var
         InvoiceCustLedgerEntry: Record "Cust. Ledger Entry";

@@ -4,7 +4,7 @@
   "publisher": "Castor Dafonte",
   "brief": "Learn Business Central by doing: hands-on exercises with belts and points, checked on your real data.",
   "description": "Dojo turns Business Central into a training ground. Each exercise has a statement, a link to the Microsoft Learn lesson and a checker that reads the result in your tables, so you practise with real documents instead of theory. Earn points and belts, from creating your first customer to closing the fiscal year.",
-  "version": "28.0.0.9",
+  "version": "28.0.0.10",
   "privacyStatement": "https://github.com/castordafonte/bc-dojo",
   "EULA": "https://github.com/castordafonte/bc-dojo/blob/main/LICENSE",
   "help": "https://github.com/castordafonte/bc-dojo",

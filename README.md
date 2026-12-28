@@ -7,10 +7,10 @@ Learn Business Central by doing. Each exercise has a statement, a link to the Mi
 | Belt | Exercises |
 |---|---|
 | White | Create a customer, an item and a vendor |
-| Yellow | Post a sales invoice, post a purchase invoice, ship and invoice a sales order |
-| Orange | Apply a customer payment, post an applied credit memo, cancel a posted sales invoice |
-| Green | Set up general, customer and VAT posting |
-| Black | Close a fiscal year, close the income statement |
+| Yellow | Post a sales invoice, post a purchase invoice, ship and invoice a sales order, receive a purchase order in two parts |
+| Orange | Apply a customer payment, post an applied credit memo, cancel a posted sales invoice, pay a vendor invoice, reconcile a bank account |
+| Green | Set up general, customer and VAT posting, make a dimension mandatory |
+| Black | Close a fiscal year, close the income statement, post the VAT settlement |
 
 ## Tips
 

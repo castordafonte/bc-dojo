@@ -35,6 +35,19 @@ codeunit 88101 "DOJ Exercise Catalog"
     CloseFiscalYearHintTxt: Label 'On the Accounting Periods page choose Close Year. If there is no next fiscal year yet, create it first with Create Year.', Comment = 'ESP="En la página Periodos contables elija Fijar cierre. Si aún no existe el ejercicio siguiente, créelo antes con Crear ejercicio."';
     CloseIncomeStatementTxt: Label 'Transfer the result of a closed fiscal year to the balance sheet with the Close Income Statement batch job. If it leaves lines in the general journal, post them.', Comment = 'ESP="Traspase el resultado de un ejercicio cerrado al balance con el proceso Cerrar balance de ingresos. Si deja líneas en el diario general, regístrelas."';
     CloseIncomeStatementHintTxt: Label 'Run the batch job from its link on the practice step. Choose a general journal batch without a balancing account, a document number and the retained earnings account of your chart of accounts. With an additional reporting currency the entries are posted directly.', Comment = 'ESP="Ejecute el proceso desde su enlace en el paso de práctica. Elija una sección de diario sin contrapartida, un número de documento y la cuenta de resultados de su plan de cuentas. Con divisa adicional de informe, los movimientos se registran directamente."';
+    BankReconciliationUrlTxt: Label 'https://learn.microsoft.com/training/modules/bank-reconciliation-dynamics-365-business-central/', Locked = true;
+    DimensionsUrlTxt: Label 'https://learn.microsoft.com/training/modules/dimensions-dynamics-365-business-central/', Locked = true;
+    VATSettlementUrlTxt: Label 'https://learn.microsoft.com/training/modules/settlements-dynamics-365-business-central/', Locked = true;
+    ReceiveInTwoPartsTxt: Label 'A delivery arrives incomplete. Receive part of a purchase order, receive the rest later and invoice the same order.', Comment = 'ESP="Una entrega llega incompleta. Reciba parte de un pedido de compra, reciba el resto más tarde y facture el mismo pedido."';
+    ReceiveInTwoPartsHintTxt: Label 'On the purchase order set Qty. to Receive below the quantity and post only the receipt. Post the second receipt and then the invoice, with the Vendor Invoice No. filled in.', Comment = 'ESP="En el pedido de compra ponga una Cantidad a recibir menor que la cantidad y registre solo la recepción. Registre la segunda recepción y después la factura, con el Nº factura proveedor relleno."';
+    ApplyVendorPaymentTxt: Label 'Pay an open vendor invoice. Post the payment in the payment journal and apply it to the invoice so that both entries are closed.', Comment = 'ESP="Pague una factura de proveedor pendiente. Registre el pago en el diario de pagos y liquídelo contra la factura para que ambos movimientos queden cerrados."';
+    ApplyVendorPaymentHintTxt: Label 'In the journal line use Document Type Payment, Account Type Vendor and the vendor number. Then choose Apply Entries, select the invoice and choose Set Applies-to ID before you post.', Comment = 'ESP="En la línea del diario use Tipo documento Pago, Tipo mov. Proveedor y el número de proveedor. Después elija Liquidar movs., seleccione la factura y pulse Marcar id. de liquidación antes de registrar."';
+    ReconcileBankAccountTxt: Label 'Reconcile a bank account: enter the statement date and ending balance, match at least one statement line with a bank ledger entry and post the reconciliation.', Comment = 'ESP="Concilie una cuenta bancaria: indique la fecha y el saldo final del extracto, relacione al menos una línea del extracto con un movimiento de banco y registre la conciliación."';
+    ReconcileBankAccountHintTxt: Label 'On the Bank Account Reconciliations page choose New, pick the bank account, choose Suggest Lines, match the lines until the difference is zero and choose Post.', Comment = 'ESP="En la página Conciliaciones bancarias elija Nuevo, seleccione el banco, elija Proponer líneas, relacione las líneas hasta que la diferencia sea cero y elija Registrar."';
+    MakeDimensionMandatoryTxt: Label 'No sale to a customer may be posted without a dimension value. Set a default dimension with mandatory value on the customer, and post a sales invoice to that customer.', Comment = 'ESP="Ninguna venta a un cliente puede registrarse sin un valor de dimensión. Configure en el cliente una dimensión predeterminada con valor obligatorio y registre una factura de venta a ese cliente."';
+    MakeDimensionMandatoryHintTxt: Label 'On the customer card choose Dimensions, add a line with Value Posting set to Code Mandatory, and then fill in the dimension value on the sales invoice before you post it.', Comment = 'ESP="En la ficha del cliente elija Dimensiones, añada una línea con Registro valor en Código obligatorio y rellene el valor de la dimensión en la factura de venta antes de registrarla."';
+    PostVATSettlementTxt: Label 'The VAT period is over. Calculate and post the VAT settlement, so that the open VAT entries are closed against the settlement account.', Comment = 'ESP="Ha terminado el periodo de IVA. Calcule y registre la liquidación de IVA para que los movimientos de IVA pendientes se cierren contra la cuenta de liquidación."';
+    PostVATSettlementHintTxt: Label 'Run the batch job from its link on the practice step. Fill in the dates, the document number and the settlement account, and turn on Post. Without Post it only prints a test report.', Comment = 'ESP="Ejecute el proceso desde su enlace en el paso de práctica. Rellene las fechas, el número de documento y la cuenta de liquidación, y active Registrar. Sin Registrar solo imprime un informe de prueba."';
     /// <summary>
     /// Returns the default settings of an exercise: its belt, its position in the training path, the points, the page where
     /// it is done and the Microsoft Learn lesson.
@@ -47,14 +60,19 @@ codeunit 88101 "DOJ Exercise Catalog"
         Exercise::"Post Sales Invoice": SetDefaults(Belt::Yellow, Page::"Sales Invoice List", ShipInvoiceUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         Exercise::"Post Purchase Invoice": SetDefaults(Belt::Yellow, Page::"Purchase Invoices", ReceiveInvoiceUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         Exercise::"Ship and Invoice Order": SetDefaults(Belt::Yellow, Page::"Sales Order List", ShipInvoiceUrlTxt, Belt, Points, PracticePageId, LearnUrl);
+        Exercise::"Receive Order in Two Parts": SetDefaults(Belt::Yellow, Page::"Purchase Order List", ReceiveInvoiceUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         Exercise::"Apply Customer Payment": SetDefaults(Belt::Orange, Page::"Cash Receipt Journal", EnterPaymentsUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         Exercise::"Post Applied Credit Memo": SetDefaults(Belt::Orange, Page::"Sales Credit Memos", EnterPaymentsUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         Exercise::"Cancel Posted Invoice": SetDefaults(Belt::Orange, Page::"Posted Sales Invoices", ShipInvoiceUrlTxt, Belt, Points, PracticePageId, LearnUrl);
+        Exercise::"Apply Vendor Payment": SetDefaults(Belt::Orange, Page::"Payment Journal", EnterPaymentsUrlTxt, Belt, Points, PracticePageId, LearnUrl);
+        Exercise::"Reconcile Bank Account": SetDefaults(Belt::Orange, Page::"Bank Acc. Reconciliation List", BankReconciliationUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         Exercise::"Set Up Gen. Posting": SetDefaults(Belt::Green, Page::"Gen. Product Posting Groups", PostingGroupsUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         Exercise::"Set Up Customer Posting Group": SetDefaults(Belt::Green, Page::"Customer Posting Groups", PostingGroupsUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         Exercise::"Set Up VAT Posting": SetDefaults(Belt::Green, Page::"VAT Posting Setup", VATSetupUrlTxt, Belt, Points, PracticePageId, LearnUrl);
+        Exercise::"Make Dimension Mandatory": SetDefaults(Belt::Green, Page::"Customer List", DimensionsUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         Exercise::"Close Fiscal Year": SetDefaults(Belt::Black, Page::"Accounting Periods", CloseFiscalYearUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         Exercise::"Close Income Statement": SetDefaults(Belt::Black, Page::"General Journal", CloseFiscalYearUrlTxt, Belt, Points, PracticePageId, LearnUrl);
+        Exercise::"Post VAT Settlement": SetDefaults(Belt::Black, Page::"VAT Entries", VATSettlementUrlTxt, Belt, Points, PracticePageId, LearnUrl);
         end;
     end;
     /// <summary>
@@ -68,6 +86,8 @@ codeunit 88101 "DOJ Exercise Catalog"
         Exercise::"Set Up Customer Posting Group": SecondPracticePageId:=Page::"Customer List";
         Exercise::"Set Up VAT Posting": SecondPracticePageId:=Page::"VAT Product Posting Groups";
         Exercise::"Close Income Statement": PracticeReportId:=Report::"Close Income Statement";
+        Exercise::"Make Dimension Mandatory": SecondPracticePageId:=Page::"Sales Invoice List";
+        Exercise::"Post VAT Settlement": PracticeReportId:=Report::"Calc. and Post VAT Settlement";
         end;
     end;
     /// <summary>
@@ -88,6 +108,11 @@ codeunit 88101 "DOJ Exercise Catalog"
         Exercise::"Set Up VAT Posting": exit(SetUpVATPostingTxt);
         Exercise::"Close Fiscal Year": exit(CloseFiscalYearTxt);
         Exercise::"Close Income Statement": exit(CloseIncomeStatementTxt);
+        Exercise::"Receive Order in Two Parts": exit(ReceiveInTwoPartsTxt);
+        Exercise::"Apply Vendor Payment": exit(ApplyVendorPaymentTxt);
+        Exercise::"Reconcile Bank Account": exit(ReconcileBankAccountTxt);
+        Exercise::"Make Dimension Mandatory": exit(MakeDimensionMandatoryTxt);
+        Exercise::"Post VAT Settlement": exit(PostVATSettlementTxt);
         end;
     end;
     /// <summary>
@@ -108,6 +133,11 @@ codeunit 88101 "DOJ Exercise Catalog"
         Exercise::"Set Up VAT Posting": exit(SetUpVATPostingHintTxt);
         Exercise::"Close Fiscal Year": exit(CloseFiscalYearHintTxt);
         Exercise::"Close Income Statement": exit(CloseIncomeStatementHintTxt);
+        Exercise::"Receive Order in Two Parts": exit(ReceiveInTwoPartsHintTxt);
+        Exercise::"Apply Vendor Payment": exit(ApplyVendorPaymentHintTxt);
+        Exercise::"Reconcile Bank Account": exit(ReconcileBankAccountHintTxt);
+        Exercise::"Make Dimension Mandatory": exit(MakeDimensionMandatoryHintTxt);
+        Exercise::"Post VAT Settlement": exit(PostVATSettlementHintTxt);
         end;
     end;
     /// <summary>

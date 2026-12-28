@@ -6,5 +6,9 @@
     "Source"
   ],
   "testFolders": [],
-  "bcptTestFolders": []
+  "bcptTestFolders": [],
+  "enableCodeCop": true,
+  "enableUICop": true,
+  "enablePerTenantExtensionCop": true,
+  "rulesetFile": "Source/.codeAnalysis/al.ruleset.json"
 }
