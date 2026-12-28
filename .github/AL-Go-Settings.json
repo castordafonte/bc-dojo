@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/AL-Go-Actions/v10.0/.Modules/settings.schema.json",
+  "type": "PTE",
+  "unusedALGoSystemFiles": [
+    ".github/workflows/_BuildALGoProject.yaml",
+    ".github/workflows/CreateRelease.yaml"
+  ],
+  "templateUrl": "https://github.com/microsoft/AL-Go-PTE@main"
+}
