@@ -430,7 +430,9 @@ page 88110 "DOJ Exercise Wizard"
             if DojoMgt.IsHintUsed(Rec.Exercise) then PointsEarnedTxt := StrSubstNo(PointsEarnedWithHintLbl, DojoMgt.CalcPoints(Rec.Exercise, true), DojoMgt.GetTotalPoints())
             else
                 PointsEarnedTxt := StrSubstNo(PointsEarnedLbl, DojoMgt.CalcPoints(Rec.Exercise, false), DojoMgt.GetTotalPoints());
-            if DojoMgt.GetBelt(NewBelt) then if (not HadBelt) or (NewBelt <> OldBelt) then NewBeltTxt := StrSubstNo(NewBeltLbl, LowerCase(Format(NewBelt)));
+            if DojoMgt.GetBelt(NewBelt) then
+                if (not HadBelt) or (NewBelt <> OldBelt) then
+                    NewBeltTxt := StrSubstNo(NewBeltLbl, LowerCase(Format(NewBelt)));
             // Only the exercise that completes the Dojo celebrates it, not a passed one practised again.
             AllDone := (not WasPassed) and (not DojoMgt.FindNextExercise(NextExercise));
         end;

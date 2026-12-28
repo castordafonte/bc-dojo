@@ -220,8 +220,7 @@ page 88111 "DOJ Dojo Setup Wizard"
     local procedure NextStep(Backwards: Boolean)
     begin
         if Backwards then Step -= 1
-        else
-        begin
+        else begin
             if (Step = Step::Environment) and not DemoConfirmed then Error(NotConfirmedErr);
             Step += 1;
         end;

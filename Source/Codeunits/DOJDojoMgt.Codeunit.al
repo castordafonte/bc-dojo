@@ -70,7 +70,9 @@ codeunit 88100 "DOJ Dojo Mgt."
                 ExerciseProgress."Passed At" := CurrentDateTime();
             end;
         end
-        else if ExerciseProgress.Status = ExerciseProgress.Status::"Not Started" then ExerciseProgress.Status := ExerciseProgress.Status::"In Progress";
+        else
+            if ExerciseProgress.Status = ExerciseProgress.Status::"Not Started" then
+                ExerciseProgress.Status := ExerciseProgress.Status::"In Progress";
         SaveProgress(ExerciseProgress);
         exit(Passed);
     end;

@@ -37,8 +37,7 @@ page 88103 "DOJ Check Part"
             CheckTxt := StrSubstNo(PassedLbl, Rec.Description);
             PassedStyle := Format(PageStyle::Favorable);
         end
-        else
-        begin
+        else begin
             CheckTxt := StrSubstNo(FailedLbl, Rec.Description);
             PassedStyle := Format(PageStyle::Unfavorable);
         end;
