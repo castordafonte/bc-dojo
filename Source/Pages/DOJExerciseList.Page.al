@@ -82,7 +82,7 @@ page 88100 "DOJ Exercise List"
                     var
                         DojoMgt: Codeunit "DOJ Dojo Mgt.";
                     begin
-                        if not DojoMgt.ContinueTraining()then Message(AllPassedMsg);
+                        if not DojoMgt.ContinueTraining() then Message(AllPassedMsg);
                         CurrPage.Update(false);
                     end;
                 }
@@ -160,10 +160,10 @@ page 88100 "DOJ Exercise List"
     end;
     trigger OnAfterGetRecord()
     begin
-        case Rec.Status of Rec.Status::Passed: StatusStyle:=Format(PageStyle::Favorable);
-        Rec.Status::"In Progress": StatusStyle:=Format(PageStyle::Ambiguous);
+        case Rec.Status of Rec.Status::Passed: StatusStyle := Format(PageStyle::Favorable);
+        Rec.Status::"In Progress": StatusStyle := Format(PageStyle::Ambiguous);
         else
-            StatusStyle:=Format(PageStyle::Standard);
+            StatusStyle := Format(PageStyle::Standard);
         end;
     end;
 }

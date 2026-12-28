@@ -80,12 +80,12 @@ codeunit 88101 "DOJ Exercise Catalog"
     /// </summary>
     procedure GetExtraPracticeObjects(Exercise: Enum "DOJ Exercise"; var SecondPracticePageId: Integer; var PracticeReportId: Integer)
     begin
-        SecondPracticePageId:=0;
-        PracticeReportId:=0;
-        case Exercise of Exercise::"Set Up Gen. Posting": SecondPracticePageId:=Page::"General Posting Setup";
-        Exercise::"Set Up Customer Posting Group": SecondPracticePageId:=Page::"Customer List";
-        Exercise::"Set Up VAT Posting": SecondPracticePageId:=Page::"VAT Product Posting Groups";
-        Exercise::"Close Income Statement": PracticeReportId:=Report::"Close Income Statement";
+        SecondPracticePageId := 0;
+        PracticeReportId := 0;
+        case Exercise of Exercise::"Set Up Gen. Posting": SecondPracticePageId := Page::"General Posting Setup";
+        Exercise::"Set Up Customer Posting Group": SecondPracticePageId := Page::"Customer List";
+        Exercise::"Set Up VAT Posting": SecondPracticePageId := Page::"VAT Product Posting Groups";
+        Exercise::"Close Income Statement": PracticeReportId := Report::"Close Income Statement";
         Exercise::"Make Dimension Mandatory": SecondPracticePageId := Page::"Sales Invoice List";
         Exercise::"Post VAT Settlement": PracticeReportId := Report::"Calc. and Post VAT Settlement";
         end;
@@ -93,7 +93,8 @@ codeunit 88101 "DOJ Exercise Catalog"
     /// <summary>
     /// Returns the statement of the exercise: what the user must do in Business Central.
     /// </summary>
-    procedure GetStatement(Exercise: Enum "DOJ Exercise"): Text begin
+    procedure GetStatement(Exercise: Enum "DOJ Exercise"): Text
+    begin
         case Exercise of Exercise::"Create Customer": exit(CreateCustomerTxt);
         Exercise::"Create Item": exit(CreateItemTxt);
         Exercise::"Create Vendor": exit(CreateVendorTxt);
@@ -118,7 +119,8 @@ codeunit 88101 "DOJ Exercise Catalog"
     /// <summary>
     /// Returns the hint of the exercise: where to click in Business Central.
     /// </summary>
-    procedure GetHint(Exercise: Enum "DOJ Exercise"): Text begin
+    procedure GetHint(Exercise: Enum "DOJ Exercise"): Text
+    begin
         case Exercise of Exercise::"Create Customer": exit(CreateCustomerHintTxt);
         Exercise::"Create Item": exit(CreateItemHintTxt);
         Exercise::"Create Vendor": exit(CreateVendorHintTxt);
@@ -143,14 +145,15 @@ codeunit 88101 "DOJ Exercise Catalog"
     /// <summary>
     /// Returns the points of an exercise of the belt: 10 for white, 20 for yellow and so on up to 50 for black.
     /// </summary>
-    procedure GetBeltPoints(Belt: Enum "DOJ Belt"): Integer begin
+    procedure GetBeltPoints(Belt: Enum "DOJ Belt"): Integer
+    begin
         exit((Belt.AsInteger() + 1) * 10);
     end;
     local procedure SetDefaults(DefaultBelt: Enum "DOJ Belt"; DefaultPageId: Integer; DefaultUrl: Text[250]; var Belt: Enum "DOJ Belt"; var Points: Integer; var PracticePageId: Integer; var LearnUrl: Text[250])
     begin
-        Belt:=DefaultBelt;
-        Points:=GetBeltPoints(DefaultBelt);
-        PracticePageId:=DefaultPageId;
-        LearnUrl:=DefaultUrl;
+        Belt := DefaultBelt;
+        Points := GetBeltPoints(DefaultBelt);
+        PracticePageId := DefaultPageId;
+        LearnUrl := DefaultUrl;
     end;
 }

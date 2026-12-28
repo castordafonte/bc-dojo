@@ -59,13 +59,13 @@ page 88102 "DOJ Belt FactBox"
         DojoMgt: Codeunit "DOJ Dojo Mgt.";
         Belt: Enum "DOJ Belt";
     begin
-        if DojoMgt.GetBelt(Belt)then BeltTxt:=Format(Belt)
+        if DojoMgt.GetBelt(Belt) then BeltTxt := Format(Belt)
         else
-            BeltTxt:=NoBeltTxt;
-        TotalPoints:=DojoMgt.GetTotalPoints();
-        PassedTxt:=StrSubstNo(PassedLbl, DojoMgt.GetPassedCount(), Exercise.Count());
-        if DojoMgt.FindNextExercise(Exercise)then NextExerciseTxt:=Format(Exercise.Exercise)
+            BeltTxt := NoBeltTxt;
+        TotalPoints := DojoMgt.GetTotalPoints();
+        PassedTxt := StrSubstNo(PassedLbl, DojoMgt.GetPassedCount(), Exercise.Count());
+        if DojoMgt.FindNextExercise(Exercise) then NextExerciseTxt := Format(Exercise.Exercise)
         else
-            NextExerciseTxt:=AllPassedTxt;
+            NextExerciseTxt := AllPassedTxt;
     end;
 }

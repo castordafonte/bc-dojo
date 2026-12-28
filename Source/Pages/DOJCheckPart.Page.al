@@ -34,13 +34,13 @@ page 88103 "DOJ Check Part"
     begin
         // The symbol keeps the result readable on the selected row, which loses the colour.
         if Rec.Passed then begin
-            CheckTxt:=StrSubstNo(PassedLbl, Rec.Description);
-            PassedStyle:=Format(PageStyle::Favorable);
+            CheckTxt := StrSubstNo(PassedLbl, Rec.Description);
+            PassedStyle := Format(PageStyle::Favorable);
         end
         else
         begin
-            CheckTxt:=StrSubstNo(FailedLbl, Rec.Description);
-            PassedStyle:=Format(PageStyle::Unfavorable);
+            CheckTxt := StrSubstNo(FailedLbl, Rec.Description);
+            PassedStyle := Format(PageStyle::Unfavorable);
         end;
     end;
     /// <summary>

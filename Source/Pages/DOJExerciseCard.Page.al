@@ -151,6 +151,6 @@ page 88101 "DOJ Exercise Card"
     var
         ExerciseCatalog: Codeunit "DOJ Exercise Catalog";
     begin
-        StatementTxt:=ExerciseCatalog.GetStatement(Rec.Exercise);
+        StatementTxt := ExerciseCatalog.GetStatement(Rec.Exercise);
     end;
 }

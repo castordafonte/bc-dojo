@@ -205,37 +205,37 @@ page 88111 "DOJ Dojo Setup Wizard"
     trigger OnInit()
     begin
         LoadTopBanners();
-        StartFirst:=true;
+        StartFirst := true;
     end;
     trigger OnOpenPage()
     var
         EnvironmentInformation: Codeunit "Environment Information";
     begin
-        if EnvironmentInformation.IsSandbox()then EnvironmentTxt:=StrSubstNo(SandboxLbl, EnvironmentInformation.GetEnvironmentName())
+        if EnvironmentInformation.IsSandbox() then EnvironmentTxt := StrSubstNo(SandboxLbl, EnvironmentInformation.GetEnvironmentName())
         else
-            EnvironmentTxt:=StrSubstNo(ProductionLbl, EnvironmentInformation.GetEnvironmentName());
-        Step:=Step::Welcome;
+            EnvironmentTxt := StrSubstNo(ProductionLbl, EnvironmentInformation.GetEnvironmentName());
+        Step := Step::Welcome;
         ShowStep();
     end;
     local procedure NextStep(Backwards: Boolean)
     begin
-        if Backwards then Step-=1
+        if Backwards then Step -= 1
         else
         begin
-            if(Step = Step::Environment) and not DemoConfirmed then Error(NotConfirmedErr);
-            Step+=1;
+            if (Step = Step::Environment) and not DemoConfirmed then Error(NotConfirmedErr);
+            Step += 1;
         end;
         ShowStep();
     end;
     local procedure ShowStep()
     begin
-        WelcomeStepVisible:=Step = Step::Welcome;
-        EnvironmentStepVisible:=Step = Step::Environment;
-        BeltsStepVisible:=Step = Step::Belts;
-        FinishStepVisible:=Step = Step::Finish;
-        BackEnabled:=Step <> Step::Welcome;
-        NextEnabled:=Step <> Step::Finish;
-        FinishEnabled:=Step = Step::Finish;
+        WelcomeStepVisible := Step = Step::Welcome;
+        EnvironmentStepVisible := Step = Step::Environment;
+        BeltsStepVisible := Step = Step::Belts;
+        FinishStepVisible := Step = Step::Finish;
+        BackEnabled := Step <> Step::Welcome;
+        NextEnabled := Step <> Step::Finish;
+        FinishEnabled := Step = Step::Finish;
     end;
     local procedure FinishWizard()
     var
@@ -252,6 +252,7 @@ page 88111 "DOJ Dojo Setup Wizard"
     end;
     local procedure LoadTopBanners()
     begin
-        if MediaRepositoryStandard.Get('AssistedSetup-NoText-400px.png', Format(CurrentClientType())) and MediaRepositoryDone.Get('AssistedSetupDone-NoText-400px.png', Format(CurrentClientType()))then if MediaResourcesStandard.Get(MediaRepositoryStandard."Media Resources Ref") and MediaResourcesDone.Get(MediaRepositoryDone."Media Resources Ref")then TopBannerVisible:=MediaResourcesDone."Media Reference".HasValue();
+        if MediaRepositoryStandard.Get('AssistedSetup-NoText-400px.png', Format(CurrentClientType())) and MediaRepositoryDone.Get('AssistedSetupDone-NoText-400px.png', Format(CurrentClientType())) then
+            if MediaResourcesStandard.Get(MediaRepositoryStandard."Media Resources Ref") and MediaResourcesDone.Get(MediaRepositoryDone."Media Resources Ref") then TopBannerVisible := MediaResourcesDone."Media Reference".HasValue();
     end;
 }

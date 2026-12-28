@@ -56,10 +56,11 @@ codeunit 88102 "DOJ Exercise Checks"
     /// since ExerciseStartedAt count, so the data that was already in the company never passes an exercise.
     /// Returns true when every check passes, and the result of each check in CheckBuffer.
     /// </summary>
-    procedure Check(Exercise: Enum "DOJ Exercise"; ExerciseStartedAt: DateTime; var CheckBuffer: Record "DOJ Check Buffer" temporary): Boolean begin
+    procedure Check(Exercise: Enum "DOJ Exercise"; ExerciseStartedAt: DateTime; var CheckBuffer: Record "DOJ Check Buffer" temporary): Boolean
+    begin
         TempCheckBuffer.Reset();
         TempCheckBuffer.DeleteAll();
-        StartedAt:=ExerciseStartedAt;
+        StartedAt := ExerciseStartedAt;
         case Exercise of Exercise::"Create Customer": CheckCreateCustomer();
         Exercise::"Create Item": CheckCreateItem();
         Exercise::"Create Vendor": CheckCreateVendor();
@@ -90,7 +91,7 @@ codeunit 88102 "DOJ Exercise Checks"
     begin
         Customer.SetRange(SystemCreatedBy, UserSecurityId());
         Customer.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
-        if not AddRecordCheck(CustomerCreatedTxt, Customer.FindLast(), Customer."No." + ' ' + Customer.Name)then exit;
+        if not AddRecordCheck(CustomerCreatedTxt, Customer.FindLast(), Customer."No." + ' ' + Customer.Name) then exit;
         AddCheck(HasNameTxt, Customer.Name <> '');
         AddCheck(HasAddressTxt, (Customer.Address <> '') and (Customer.City <> ''));
         AddCheck(HasGenBusPostingGroupTxt, Customer."Gen. Bus. Posting Group" <> '');
@@ -103,7 +104,7 @@ codeunit 88102 "DOJ Exercise Checks"
     begin
         Item.SetRange(SystemCreatedBy, UserSecurityId());
         Item.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
-        if not AddRecordCheck(ItemCreatedTxt, Item.FindLast(), Item."No." + ' ' + Item.Description)then exit;
+        if not AddRecordCheck(ItemCreatedTxt, Item.FindLast(), Item."No." + ' ' + Item.Description) then exit;
         AddCheck(HasDescriptionTxt, Item.Description <> '');
         AddCheck(HasBaseUnitOfMeasureTxt, Item."Base Unit of Measure" <> '');
         AddCheck(HasUnitPriceTxt, Item."Unit Price" > 0);
@@ -116,7 +117,7 @@ codeunit 88102 "DOJ Exercise Checks"
     begin
         Vendor.SetRange(SystemCreatedBy, UserSecurityId());
         Vendor.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
-        if not AddRecordCheck(VendorCreatedTxt, Vendor.FindLast(), Vendor."No." + ' ' + Vendor.Name)then exit;
+        if not AddRecordCheck(VendorCreatedTxt, Vendor.FindLast(), Vendor."No." + ' ' + Vendor.Name) then exit;
         AddCheck(HasNameTxt, Vendor.Name <> '');
         AddCheck(HasGenBusPostingGroupTxt, Vendor."Gen. Bus. Posting Group" <> '');
         AddCheck(HasVendorPostingGroupTxt, Vendor."Vendor Posting Group" <> '');
@@ -129,7 +130,7 @@ codeunit 88102 "DOJ Exercise Checks"
     begin
         SalesInvoiceHeader.SetRange(SystemCreatedBy, UserSecurityId());
         SalesInvoiceHeader.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
-        if not AddRecordCheck(SalesInvoicePostedTxt, SalesInvoiceHeader.FindLast(), SalesInvoiceHeader."No.")then exit;
+        if not AddRecordCheck(SalesInvoicePostedTxt, SalesInvoiceHeader.FindLast(), SalesInvoiceHeader."No.") then exit;
         SalesInvoiceLine.SetRange("Document No.", SalesInvoiceHeader."No.");
         SalesInvoiceLine.SetRange(Type, SalesInvoiceLine.Type::Item);
         AddCheck(HasItemLineTxt, not SalesInvoiceLine.IsEmpty());
@@ -143,7 +144,7 @@ codeunit 88102 "DOJ Exercise Checks"
     begin
         PurchInvHeader.SetRange(SystemCreatedBy, UserSecurityId());
         PurchInvHeader.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
-        if not AddRecordCheck(PurchaseInvoicePostedTxt, PurchInvHeader.FindLast(), PurchInvHeader."No.")then exit;
+        if not AddRecordCheck(PurchaseInvoicePostedTxt, PurchInvHeader.FindLast(), PurchInvHeader."No.") then exit;
         PurchInvHeader.CalcFields(Amount);
         AddCheck(HasAmountTxt, PurchInvHeader.Amount > 0);
         PurchInvLine.SetRange("Document No.", PurchInvHeader."No.");
@@ -158,7 +159,7 @@ codeunit 88102 "DOJ Exercise Checks"
         SalesShipmentHeader.SetRange(SystemCreatedBy, UserSecurityId());
         SalesShipmentHeader.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
         SalesShipmentHeader.SetFilter("Order No.", '<>%1', '');
-        if not AddRecordCheck(OrderShippedTxt, SalesShipmentHeader.FindLast(), SalesShipmentHeader."Order No.")then exit;
+        if not AddRecordCheck(OrderShippedTxt, SalesShipmentHeader.FindLast(), SalesShipmentHeader."Order No.") then exit;
         SalesInvoiceHeader.SetRange(SystemCreatedBy, UserSecurityId());
         SalesInvoiceHeader.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
         SalesInvoiceHeader.SetRange("Order No.", SalesShipmentHeader."Order No.");
@@ -171,7 +172,7 @@ codeunit 88102 "DOJ Exercise Checks"
         CustLedgerEntry.SetRange(SystemCreatedBy, UserSecurityId());
         CustLedgerEntry.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
         CustLedgerEntry.SetRange("Document Type", CustLedgerEntry."Document Type"::Payment);
-        if not AddRecordCheck(PaymentPostedTxt, CustLedgerEntry.FindLast(), CustLedgerEntry."Document No.")then exit;
+        if not AddRecordCheck(PaymentPostedTxt, CustLedgerEntry.FindLast(), CustLedgerEntry."Document No.") then exit;
         AddCheck(EntryClosedTxt, not CustLedgerEntry.Open);
         AddCheck(AppliedToInvoiceTxt, IsAppliedToInvoice(CustLedgerEntry));
     end;
@@ -182,10 +183,10 @@ codeunit 88102 "DOJ Exercise Checks"
     begin
         SalesCrMemoHeader.SetRange(SystemCreatedBy, UserSecurityId());
         SalesCrMemoHeader.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
-        if not AddRecordCheck(CreditMemoPostedTxt, SalesCrMemoHeader.FindLast(), SalesCrMemoHeader."No.")then exit;
+        if not AddRecordCheck(CreditMemoPostedTxt, SalesCrMemoHeader.FindLast(), SalesCrMemoHeader."No.") then exit;
         CustLedgerEntry.SetRange("Document Type", CustLedgerEntry."Document Type"::"Credit Memo");
         CustLedgerEntry.SetRange("Document No.", SalesCrMemoHeader."No.");
-        if not CustLedgerEntry.FindFirst()then CustLedgerEntry.Open:=true;
+        if not CustLedgerEntry.FindFirst() then CustLedgerEntry.Open := true;
         AddCheck(EntryClosedTxt, not CustLedgerEntry.Open);
         AddCheck(AppliedToInvoiceTxt, IsAppliedToInvoice(CustLedgerEntry));
     end;
@@ -196,7 +197,7 @@ codeunit 88102 "DOJ Exercise Checks"
         CancelledDocument.SetRange(SystemCreatedBy, UserSecurityId());
         CancelledDocument.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
         CancelledDocument.SetRange("Source ID", Database::"Sales Invoice Header");
-        if not AddRecordCheck(InvoiceCancelledTxt, CancelledDocument.FindLast(), CancelledDocument."Cancelled Doc. No.")then exit;
+        if not AddRecordCheck(InvoiceCancelledTxt, CancelledDocument.FindLast(), CancelledDocument."Cancelled Doc. No.") then exit;
         AddCheck(CorrectiveCreditMemoTxt, CancelledDocument."Cancelled By Doc. No." <> '');
     end;
     local procedure CheckSetUpGenPosting()
@@ -206,14 +207,14 @@ codeunit 88102 "DOJ Exercise Checks"
     begin
         GenProductPostingGroup.SetRange(SystemCreatedBy, UserSecurityId());
         GenProductPostingGroup.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
-        if not AddRecordCheck(GenProdPostingGroupCreatedTxt, GenProductPostingGroup.FindLast(), GenProductPostingGroup.Code)then exit;
+        if not AddRecordCheck(GenProdPostingGroupCreatedTxt, GenProductPostingGroup.FindLast(), GenProductPostingGroup.Code) then exit;
         GeneralPostingSetup.SetRange("Gen. Prod. Posting Group", GenProductPostingGroup.Code);
-        if not AddCheck(GeneralPostingSetupTxt, GeneralPostingSetup.FindFirst())then exit;
+        if not AddCheck(GeneralPostingSetupTxt, GeneralPostingSetup.FindFirst()) then exit;
         // Any line of the new group with complete accounts is enough; the first one decides otherwise.
         GeneralPostingSetup.SetFilter("Sales Account", '<>%1', '');
         GeneralPostingSetup.SetFilter("Purch. Account", '<>%1', '');
         GeneralPostingSetup.SetFilter("COGS Account", '<>%1', '');
-        if GeneralPostingSetup.FindFirst()then;
+        if GeneralPostingSetup.FindFirst() then;
         // Field captions follow the language and country version of the user, as on the setup page.
         AddCheck(StrSubstNo(SetupHasValueLbl, GeneralPostingSetup.FieldCaption("Sales Account")), GeneralPostingSetup."Sales Account" <> '');
         AddCheck(StrSubstNo(SetupHasValueLbl, GeneralPostingSetup.FieldCaption("Purch. Account")), GeneralPostingSetup."Purch. Account" <> '');
@@ -226,7 +227,7 @@ codeunit 88102 "DOJ Exercise Checks"
     begin
         CustomerPostingGroup.SetRange(SystemCreatedBy, UserSecurityId());
         CustomerPostingGroup.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
-        if not AddRecordCheck(CustomerPostingGroupCreatedTxt, CustomerPostingGroup.FindLast(), CustomerPostingGroup.Code)then exit;
+        if not AddRecordCheck(CustomerPostingGroupCreatedTxt, CustomerPostingGroup.FindLast(), CustomerPostingGroup.Code) then exit;
         AddCheck(StrSubstNo(HasValueLbl, CustomerPostingGroup.FieldCaption("Receivables Account")), CustomerPostingGroup."Receivables Account" <> '');
         Customer.SetRange("Customer Posting Group", CustomerPostingGroup.Code);
         AddCheck(AssignedToCustomerTxt, not Customer.IsEmpty());
@@ -237,7 +238,7 @@ codeunit 88102 "DOJ Exercise Checks"
     begin
         VATPostingSetup.SetRange(SystemCreatedBy, UserSecurityId());
         VATPostingSetup.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
-        if not AddRecordCheck(VATPostingSetupCreatedTxt, VATPostingSetup.FindLast(), VATPostingSetup."VAT Bus. Posting Group" + ' / ' + VATPostingSetup."VAT Prod. Posting Group")then exit;
+        if not AddRecordCheck(VATPostingSetupCreatedTxt, VATPostingSetup.FindLast(), VATPostingSetup."VAT Bus. Posting Group" + ' / ' + VATPostingSetup."VAT Prod. Posting Group") then exit;
         AddCheck(StrSubstNo(HasValueLbl, VATPostingSetup.FieldCaption("VAT %")), VATPostingSetup."VAT %" > 0);
         AddCheck(StrSubstNo(HasValueLbl, VATPostingSetup.FieldCaption("Sales VAT Account")), VATPostingSetup."Sales VAT Account" <> '');
         AddCheck(StrSubstNo(HasValueLbl, VATPostingSetup.FieldCaption("Purchase VAT Account")), VATPostingSetup."Purchase VAT Account" <> '');
@@ -252,7 +253,7 @@ codeunit 88102 "DOJ Exercise Checks"
         AccountingPeriod.SetFilter(SystemModifiedAt, '>=%1', StartedAt);
         AccountingPeriod.SetRange("New Fiscal Year", true);
         AccountingPeriod.SetRange(Closed, true);
-        if not AddRecordCheck(FiscalYearClosedTxt, AccountingPeriod.FindLast(), Format(Date2DMY(AccountingPeriod."Starting Date", 3)))then exit;
+        if not AddRecordCheck(FiscalYearClosedTxt, AccountingPeriod.FindLast(), Format(Date2DMY(AccountingPeriod."Starting Date", 3))) then exit;
         // The oldest open year must be closed first; Business Central allows closing years out of order.
         OlderAccountingPeriod.SetRange("New Fiscal Year", true);
         OlderAccountingPeriod.SetRange(Closed, false);
@@ -269,8 +270,8 @@ codeunit 88102 "DOJ Exercise Checks"
         GLRegister.SetRange(SystemCreatedBy, UserSecurityId());
         GLRegister.SetFilter(SystemCreatedAt, '>=%1', StartedAt);
         GLRegister.SetRange("Source Code", SourceCodeSetup."Close Income Statement");
-        if not AddRecordCheck(ClosingEntriesPostedTxt, (SourceCodeSetup."Close Income Statement" <> '') and GLRegister.FindLast(), Format(GLRegister."No."))then exit;
-        if GLEntry.Get(GLRegister."From Entry No.")then;
+        if not AddRecordCheck(ClosingEntriesPostedTxt, (SourceCodeSetup."Close Income Statement" <> '') and GLRegister.FindLast(), Format(GLRegister."No.")) then exit;
+        if GLEntry.Get(GLRegister."From Entry No.") then;
         AddCheck(OnClosingDateTxt, (GLEntry."Posting Date" <> 0D) and (GLEntry."Posting Date" = ClosingDate(GLEntry."Posting Date")));
     end;
     local procedure CheckReceiveInTwoParts()
@@ -363,30 +364,35 @@ codeunit 88102 "DOJ Exercise Checks"
         InvoiceVendorLedgerEntry.SetRange("Document Type", InvoiceVendorLedgerEntry."Document Type"::Invoice);
         exit((VendorLedgerEntry."Entry No." <> 0) and not InvoiceVendorLedgerEntry.IsEmpty());
     end;
-    local procedure IsAppliedToInvoice(CustLedgerEntry: Record "Cust. Ledger Entry"): Boolean var
+    local procedure IsAppliedToInvoice(CustLedgerEntry: Record "Cust. Ledger Entry"): Boolean
+    var
         InvoiceCustLedgerEntry: Record "Cust. Ledger Entry";
     begin
         // The entry posted last closes the other one, so the link can point in either direction.
-        if CustLedgerEntry."Closed by Entry No." <> 0 then if InvoiceCustLedgerEntry.Get(CustLedgerEntry."Closed by Entry No.")then if InvoiceCustLedgerEntry."Document Type" = InvoiceCustLedgerEntry."Document Type"::Invoice then exit(true);
+        if CustLedgerEntry."Closed by Entry No." <> 0 then
+            if InvoiceCustLedgerEntry.Get(CustLedgerEntry."Closed by Entry No.") then
+                if InvoiceCustLedgerEntry."Document Type" = InvoiceCustLedgerEntry."Document Type"::Invoice then exit(true);
         InvoiceCustLedgerEntry.Reset();
         InvoiceCustLedgerEntry.SetRange("Closed by Entry No.", CustLedgerEntry."Entry No.");
         InvoiceCustLedgerEntry.SetRange("Document Type", InvoiceCustLedgerEntry."Document Type"::Invoice);
         exit((CustLedgerEntry."Entry No." <> 0) and not InvoiceCustLedgerEntry.IsEmpty());
     end;
-    local procedure AddRecordCheck(Description: Text; Passed: Boolean; RecordText: Text): Boolean begin
+    local procedure AddRecordCheck(Description: Text; Passed: Boolean; RecordText: Text): Boolean
+    begin
         // The record is named so the user knows which one the Dojo looked at when several were created.
         if Passed then exit(AddCheck(StrSubstNo(RecordLbl, Description, RecordText), true));
         exit(AddCheck(Description, false));
     end;
-    local procedure AddCheck(Description: Text; Passed: Boolean): Boolean var
+    local procedure AddCheck(Description: Text; Passed: Boolean): Boolean
+    var
         LineNo: Integer;
     begin
         TempCheckBuffer.Reset();
-        if TempCheckBuffer.FindLast()then LineNo:=TempCheckBuffer."Line No.";
+        if TempCheckBuffer.FindLast() then LineNo := TempCheckBuffer."Line No.";
         TempCheckBuffer.Init();
-        TempCheckBuffer."Line No.":=LineNo + 1;
-        TempCheckBuffer.Description:=CopyStr(Description, 1, MaxStrLen(TempCheckBuffer.Description));
-        TempCheckBuffer.Passed:=Passed;
+        TempCheckBuffer."Line No." := LineNo + 1;
+        TempCheckBuffer.Description := CopyStr(Description, 1, MaxStrLen(TempCheckBuffer.Description));
+        TempCheckBuffer.Passed := Passed;
         TempCheckBuffer.Insert();
         exit(Passed);
     end;

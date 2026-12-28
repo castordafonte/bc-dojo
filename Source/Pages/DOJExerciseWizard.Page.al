@@ -270,7 +270,7 @@ page 88110 "DOJ Exercise Wizard"
 
                 trigger OnAction()
                 begin
-                    Step-=1;
+                    Step -= 1;
                     ShowStep();
                 end;
             }
@@ -310,7 +310,7 @@ page 88110 "DOJ Exercise Wizard"
 
                 trigger OnAction()
                 begin
-                    Finished:=true;
+                    Finished := true;
                     CurrPage.Close();
                 end;
             }
@@ -354,7 +354,7 @@ page 88110 "DOJ Exercise Wizard"
     trigger OnInit()
     begin
         LoadTopBanner();
-        OpenNext:=true;
+        OpenNext := true;
     end;
     trigger OnOpenPage()
     var
@@ -365,23 +365,23 @@ page 88110 "DOJ Exercise Wizard"
         Exercise.SetRange("User Filter", UserSecurityId());
         Exercise.Get(ExerciseToRun);
         Exercise.CalcFields(Status);
-        Rec:=Exercise;
+        Rec := Exercise;
         Rec.Insert();
         CurrPage.Caption(Format(Rec.Exercise));
-        StatementTxt:=ExerciseCatalog.GetStatement(Rec.Exercise);
-        OpenPracticePageTxt:=GetObjectLinkText(OpenPracticePageLbl, ObjectType::Page, Rec."Practice Page ID");
-        OpenSecondPracticePageTxt:=GetObjectLinkText(OpenSecondPracticePageLbl, ObjectType::Page, Rec."Second Practice Page ID");
-        RunPracticeReportTxt:=GetObjectLinkText(RunPracticeReportLbl, ObjectType::Report, Rec."Practice Report ID");
+        StatementTxt := ExerciseCatalog.GetStatement(Rec.Exercise);
+        OpenPracticePageTxt := GetObjectLinkText(OpenPracticePageLbl, ObjectType::Page, Rec."Practice Page ID");
+        OpenSecondPracticePageTxt := GetObjectLinkText(OpenSecondPracticePageLbl, ObjectType::Page, Rec."Second Practice Page ID");
+        RunPracticeReportTxt := GetObjectLinkText(RunPracticeReportLbl, ObjectType::Report, Rec."Practice Report ID");
         // A hint that was already paid for stays visible.
-        if DojoMgt.IsHintUsed(Rec.Exercise)then begin
-            HintTxt:=ExerciseCatalog.GetHint(Rec.Exercise);
-            HintVisible:=true;
+        if DojoMgt.IsHintUsed(Rec.Exercise) then begin
+            HintTxt := ExerciseCatalog.GetHint(Rec.Exercise);
+            HintVisible := true;
         end;
         UpdateReward();
         // An exercise in progress opens on the practice step, so the user continues where they left it.
-        if Exercise.Status = Exercise.Status::"In Progress" then Step:=Step::Practice
+        if Exercise.Status = Exercise.Status::"In Progress" then Step := Step::Practice
         else
-            Step:=Step::Statement;
+            Step := Step::Statement;
         ShowStep();
     end;
     /// <summary>
@@ -389,12 +389,13 @@ page 88110 "DOJ Exercise Wizard"
     /// </summary>
     procedure SetExercise(NewExercise: Enum "DOJ Exercise")
     begin
-        ExerciseToRun:=NewExercise;
+        ExerciseToRun := NewExercise;
     end;
     /// <summary>
     /// Returns true when the user passed the exercise, chose Finish and asked to open the next exercise.
     /// </summary>
-    procedure IsNextExerciseRequested(): Boolean begin
+    procedure IsNextExerciseRequested(): Boolean
+    begin
         exit(Finished and OpenNext and not AllDone);
     end;
     local procedure StartExercise()
@@ -404,7 +405,7 @@ page 88110 "DOJ Exercise Wizard"
         DojoMgt.StartExercise(Rec.Exercise);
         // The practice step opens other pages, some of them modal.
         Commit();
-        Step:=Step::Practice;
+        Step := Step::Practice;
         ShowStep();
     end;
     local procedure CheckExercise()
@@ -417,23 +418,23 @@ page 88110 "DOJ Exercise Wizard"
         HadBelt: Boolean;
         WasPassed: Boolean;
     begin
-        HadBelt:=DojoMgt.GetBelt(OldBelt);
-        WasPassed:=DojoMgt.IsPassed(Rec.Exercise);
-        Passed:=DojoMgt.CheckExercise(Rec.Exercise, TempCheckBuffer);
+        HadBelt := DojoMgt.GetBelt(OldBelt);
+        WasPassed := DojoMgt.IsPassed(Rec.Exercise);
+        Passed := DojoMgt.CheckExercise(Rec.Exercise, TempCheckBuffer);
         // The practice page can be opened again from the result step.
         Commit();
         CurrPage.Checks.Page.SetChecks(TempCheckBuffer);
-        NewBeltTxt:='';
-        AllDone:=false;
+        NewBeltTxt := '';
+        AllDone := false;
         if Passed then begin
-            if DojoMgt.IsHintUsed(Rec.Exercise)then PointsEarnedTxt:=StrSubstNo(PointsEarnedWithHintLbl, DojoMgt.CalcPoints(Rec.Exercise, true), DojoMgt.GetTotalPoints())
+            if DojoMgt.IsHintUsed(Rec.Exercise) then PointsEarnedTxt := StrSubstNo(PointsEarnedWithHintLbl, DojoMgt.CalcPoints(Rec.Exercise, true), DojoMgt.GetTotalPoints())
             else
-                PointsEarnedTxt:=StrSubstNo(PointsEarnedLbl, DojoMgt.CalcPoints(Rec.Exercise, false), DojoMgt.GetTotalPoints());
-            if DojoMgt.GetBelt(NewBelt)then if(not HadBelt) or (NewBelt <> OldBelt)then NewBeltTxt:=StrSubstNo(NewBeltLbl, LowerCase(Format(NewBelt)));
+                PointsEarnedTxt := StrSubstNo(PointsEarnedLbl, DojoMgt.CalcPoints(Rec.Exercise, false), DojoMgt.GetTotalPoints());
+            if DojoMgt.GetBelt(NewBelt) then if (not HadBelt) or (NewBelt <> OldBelt) then NewBeltTxt := StrSubstNo(NewBeltLbl, LowerCase(Format(NewBelt)));
             // Only the exercise that completes the Dojo celebrates it, not a passed one practised again.
-            AllDone:=(not WasPassed) and (not DojoMgt.FindNextExercise(NextExercise));
+            AllDone := (not WasPassed) and (not DojoMgt.FindNextExercise(NextExercise));
         end;
-        Step:=Step::Result;
+        Step := Step::Result;
         ShowStep();
     end;
     local procedure ShowHint()
@@ -441,9 +442,10 @@ page 88110 "DOJ Exercise Wizard"
         DojoMgt: Codeunit "DOJ Dojo Mgt.";
     begin
         // The status is read from the progress table: the temporary record loses the user filter of its FlowFields.
-        if not DojoMgt.IsHintUsed(Rec.Exercise) and not DojoMgt.IsPassed(Rec.Exercise)then if not Confirm(ShowHintQst)then exit;
-        HintTxt:=DojoMgt.ShowHint(Rec.Exercise);
-        HintVisible:=true;
+        if not DojoMgt.IsHintUsed(Rec.Exercise) and not DojoMgt.IsPassed(Rec.Exercise) then
+            if not Confirm(ShowHintQst) then exit;
+        HintTxt := DojoMgt.ShowHint(Rec.Exercise);
+        HintVisible := true;
         UpdateReward();
         CurrPage.Update(false);
     end;
@@ -451,11 +453,12 @@ page 88110 "DOJ Exercise Wizard"
     var
         DojoMgt: Codeunit "DOJ Dojo Mgt.";
     begin
-        if DojoMgt.IsHintUsed(Rec.Exercise)then RewardTxt:=StrSubstNo(RewardWithHintLbl, DojoMgt.CalcPoints(Rec.Exercise, true), LowerCase(Format(Rec.Belt)))
+        if DojoMgt.IsHintUsed(Rec.Exercise) then RewardTxt := StrSubstNo(RewardWithHintLbl, DojoMgt.CalcPoints(Rec.Exercise, true), LowerCase(Format(Rec.Belt)))
         else
-            RewardTxt:=StrSubstNo(RewardLbl, Rec.Points, LowerCase(Format(Rec.Belt)));
+            RewardTxt := StrSubstNo(RewardLbl, Rec.Points, LowerCase(Format(Rec.Belt)));
     end;
-    local procedure GetObjectLinkText(LinkLbl: Text; LinkObjectType: ObjectType; ObjectId: Integer): Text var
+    local procedure GetObjectLinkText(LinkLbl: Text; LinkObjectType: ObjectType; ObjectId: Integer): Text
+    var
         AllObjWithCaption: Record AllObjWithCaption;
     begin
         if ObjectId = 0 then exit('');
@@ -463,20 +466,21 @@ page 88110 "DOJ Exercise Wizard"
         else
             AllObjWithCaption.SetRange("Object Type", AllObjWithCaption."Object Type"::Page);
         AllObjWithCaption.SetRange("Object ID", ObjectId);
-        if AllObjWithCaption.FindFirst()then exit(StrSubstNo(LinkLbl, AllObjWithCaption."Object Caption"));
+        if AllObjWithCaption.FindFirst() then exit(StrSubstNo(LinkLbl, AllObjWithCaption."Object Caption"));
         exit(StrSubstNo(LinkLbl, ObjectId));
     end;
     local procedure ShowStep()
     begin
-        StatementStepVisible:=Step = Step::Statement;
-        PracticeStepVisible:=Step = Step::Practice;
-        ResultStepVisible:=Step = Step::Result;
-        BackEnabled:=(Step = Step::Practice) or ((Step = Step::Result) and not Passed);
-        NextEnabled:=Step = Step::Statement;
-        CheckEnabled:=(Step = Step::Practice) or ((Step = Step::Result) and not Passed);
+        StatementStepVisible := Step = Step::Statement;
+        PracticeStepVisible := Step = Step::Practice;
+        ResultStepVisible := Step = Step::Result;
+        BackEnabled := (Step = Step::Practice) or ((Step = Step::Result) and not Passed);
+        NextEnabled := Step = Step::Statement;
+        CheckEnabled := (Step = Step::Practice) or ((Step = Step::Result) and not Passed);
     end;
     local procedure LoadTopBanner()
     begin
-        if MediaRepositoryStandard.Get('AssistedSetup-NoText-400px.png', Format(CurrentClientType()))then if MediaResourcesStandard.Get(MediaRepositoryStandard."Media Resources Ref")then TopBannerVisible:=MediaResourcesStandard."Media Reference".HasValue();
+        if MediaRepositoryStandard.Get('AssistedSetup-NoText-400px.png', Format(CurrentClientType())) then
+            if MediaResourcesStandard.Get(MediaRepositoryStandard."Media Resources Ref") then TopBannerVisible := MediaResourcesStandard."Media Reference".HasValue();
     end;
 }

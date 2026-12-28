@@ -17,19 +17,20 @@ codeunit 88104 "DOJ Notifications"
     /// </summary>
     procedure ShowListNotifications()
     begin
-        if not ShowWelcomeNotification()then ShowNextExerciseNotification();
+        if not ShowWelcomeNotification() then ShowNextExerciseNotification();
     end;
-    local procedure ShowWelcomeNotification(): Boolean var
+    local procedure ShowWelcomeNotification(): Boolean
+    var
         ExerciseProgress: Record "DOJ Exercise Progress";
         MyNotifications: Record "My Notifications";
         WelcomeNotification: Notification;
     begin
         ExerciseProgress.SetRange("User Security ID", UserSecurityId());
-        if not ExerciseProgress.IsEmpty()then exit(false);
-        if not MyNotifications.IsEnabled(GetWelcomeId())then exit(false);
-        WelcomeNotification.Id:=GetWelcomeId();
-        WelcomeNotification.Message:=WelcomeMsg;
-        WelcomeNotification.Scope:=NotificationScope::LocalScope;
+        if not ExerciseProgress.IsEmpty() then exit(false);
+        if not MyNotifications.IsEnabled(GetWelcomeId()) then exit(false);
+        WelcomeNotification.Id := GetWelcomeId();
+        WelcomeNotification.Message := WelcomeMsg;
+        WelcomeNotification.Scope := NotificationScope::LocalScope;
         WelcomeNotification.AddAction(StartDojoTxt, Codeunit::"DOJ Notifications", 'StartDojo');
         WelcomeNotification.AddAction(DontShowAgainTxt, Codeunit::"DOJ Notifications", 'DisableWelcome');
         WelcomeNotification.Send();
@@ -42,11 +43,11 @@ codeunit 88104 "DOJ Notifications"
         DojoMgt: Codeunit "DOJ Dojo Mgt.";
         NextExerciseNotification: Notification;
     begin
-        if not MyNotifications.IsEnabled(GetNextExerciseId())then exit;
-        if not DojoMgt.FindNextExercise(Exercise)then exit;
-        NextExerciseNotification.Id:=GetNextExerciseId();
-        NextExerciseNotification.Message:=StrSubstNo(NextExerciseMsg, Exercise.Exercise, Exercise.Points, LowerCase(Format(Exercise.Belt)));
-        NextExerciseNotification.Scope:=NotificationScope::LocalScope;
+        if not MyNotifications.IsEnabled(GetNextExerciseId()) then exit;
+        if not DojoMgt.FindNextExercise(Exercise) then exit;
+        NextExerciseNotification.Id := GetNextExerciseId();
+        NextExerciseNotification.Message := StrSubstNo(NextExerciseMsg, Exercise.Exercise, Exercise.Points, LowerCase(Format(Exercise.Belt)));
+        NextExerciseNotification.Scope := NotificationScope::LocalScope;
         NextExerciseNotification.AddAction(TrainNowTxt, Codeunit::"DOJ Notifications", 'TrainNow');
         NextExerciseNotification.AddAction(DontShowAgainTxt, Codeunit::"DOJ Notifications", 'DisableNextExercise');
         NextExerciseNotification.Send();
@@ -79,12 +80,14 @@ codeunit 88104 "DOJ Notifications"
     var
         MyNotifications: Record "My Notifications";
     begin
-        if not MyNotifications.Disable(NotificationId)then MyNotifications.InsertDefault(NotificationId, Name, Description, false);
+        if not MyNotifications.Disable(NotificationId) then MyNotifications.InsertDefault(NotificationId, Name, Description, false);
     end;
-    local procedure GetWelcomeId()NotificationId: Guid begin
+    local procedure GetWelcomeId()NotificationId: Guid
+    begin
         Evaluate(NotificationId, WelcomeIdTxt);
     end;
-    local procedure GetNextExerciseId()NotificationId: Guid begin
+    local procedure GetNextExerciseId()NotificationId: Guid
+    begin
         Evaluate(NotificationId, NextExerciseIdTxt);
     end;
     [EventSubscriber(ObjectType::Page, Page::"My Notifications", 'OnInitializingNotificationWithDefaultState', '', false, false)]
