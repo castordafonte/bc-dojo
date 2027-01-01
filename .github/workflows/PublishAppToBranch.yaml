@@ -1,10 +1,10 @@
 name: Publish app to branch
 
 on:
-  workflow_run:
-    workflows: [' CI/CD']
-    types: [completed]
+  workflow_dispatch:
+  push:
     branches: [main]
+    paths: ['.github/workflows/PublishAppToBranch.yaml']
 
 permissions:
   actions: read
@@ -12,14 +12,13 @@ permissions:
 
 jobs:
   publish:
-    if: github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Push the compiled app to the dist branch
         env:
           GH_TOKEN: ${{ github.token }}
-          RUN_ID: ${{ github.event.workflow_run.id }}
         run: |
+          RUN_ID=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow CICD.yaml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')
           gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --dir artifacts
           mkdir dist
           find artifacts -name '*.app' -path '*Apps*' -exec cp {} dist/ \;
