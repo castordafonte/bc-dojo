@@ -6,7 +6,7 @@ codeunit 88103 "DOJ Guided Experience"
     SetupTitleTxt: Label 'Set up the Dojo', Comment = 'ESP="Configurar el Dojo"';
     SetupShortTitleTxt: Label 'Set up Dojo', Comment = 'ESP="Configurar Dojo"', MaxLength = 50;
     SetupDescriptionTxt: Label 'Learn how the Dojo works, load the exercises and start your first one.', Comment = 'ESP="Conozca cómo funciona el Dojo, cargue los ejercicios y empiece el primero."', MaxLength = 1024;
-    HelpUrlTxt: Label 'https://github.com/castordafonte/bc-dojo', Locked = true, MaxLength = 250;
+    HelpUrlTxt: Label 'https://github.com/castordafonte/bc-dojo-training', Locked = true, MaxLength = 250;
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Guided Experience", 'OnRegisterAssistedSetup', '', false, false)]
     local procedure OnRegisterAssistedSetup()
     var

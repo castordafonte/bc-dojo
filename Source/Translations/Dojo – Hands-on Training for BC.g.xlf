@@ -1,0 +1,1669 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="Dojo – Hands-on Training for BC">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 3111455449 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo Check Buffer</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Búfer de comprobación del Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Check Buffer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3111455449 - Field 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies what the Dojo checked in your data.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica qué comprobó el Dojo en sus datos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Check Buffer - Field Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3111455449 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprobación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Check Buffer - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3111455449 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº línea"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Check Buffer - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3111455449 - Field 1353916356 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether your data meets the check.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si sus datos cumplen la comprobación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Check Buffer - Field Passed - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3111455449 - Field 1353916356 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Passed</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Superado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Check Buffer - Field Passed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo Exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejercicio del Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 1357648586 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many times you asked the Dojo to check the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuántas veces pidió al Dojo que comprobara el ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Attempts - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 1357648586 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Checks</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprobaciones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Attempts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 140708145 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the belt the exercise belongs to. You earn a belt when you pass all its exercises and those of the lower belts.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el cinturón al que pertenece el ejercicio. Consigue un cinturón cuando supera todos sus ejercicios y los de los cinturones inferiores."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Belt - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 140708145 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cinturón"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Belt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 4085415042 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the task to practise in Business Central.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la tarea que se practica en Business Central."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Exercise - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 4085415042 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejercicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Exercise - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 2412557489 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Microsoft Learn lesson that explains the theory behind the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la lección de Microsoft Learn que explica la teoría del ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Learn URL - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 2412557489 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Microsoft Learn Lesson</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Lección de Microsoft Learn"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Learn URL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 2991738057 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the points you earn when you pass the exercise. Showing the hint halves them.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica los puntos que gana al superar el ejercicio. Mostrar la pista los reduce a la mitad."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Points - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 2991738057 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Points</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Puntos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Points - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 1127955130 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the points you earned in the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica los puntos que ganó en el ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Points Earned - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 1127955130 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Points Earned</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Puntos ganados"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Points Earned - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 244791919 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Business Central page where you do the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la página de Business Central donde se hace el ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Practice Page ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 244791919 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Practice Page ID</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. página de práctica"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Practice Page ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 3364280388 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the batch job or report that the exercise runs, for example Close Income Statement.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el proceso o informe que ejecuta el ejercicio, por ejemplo Cerrar balance de ingresos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Practice Report ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 3364280388 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Practice Report ID</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. informe de práctica"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Practice Report ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 1276918535 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a second Business Central page that the exercise needs, for example the customer card where you assign a new posting group.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica una segunda página de Business Central que necesita el ejercicio, por ejemplo la ficha de cliente donde se asigna un grupo contable nuevo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Second Practice Page ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 1276918535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Second Practice Page ID</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. segunda página de práctica"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Second Practice Page ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether you have started or passed the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si ha empezado o superado el ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Estado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 80452985 - Field 3243278099 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User Filter</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Filtro usuario"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise - Field User Filter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1947793662 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo Exercise Progress</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Progreso de ejercicio del Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise Progress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1947793662 - Field 1357648586 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Checks</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprobaciones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise Progress - Field Attempts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1947793662 - Field 4085415042 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejercicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise Progress - Field Exercise - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1947793662 - Field 4129431704 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Hint Used</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Pista usada"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise Progress - Field Hint Used - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1947793662 - Field 47749559 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Passed At</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Superado el"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise Progress - Field Passed At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1947793662 - Field 1127955130 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Points Earned</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Puntos ganados"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise Progress - Field Points Earned - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1947793662 - Field 2014922888 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Started At</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Empezado el"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise Progress - Field Started At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1947793662 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Estado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise Progress - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1947793662 - Field 2708250016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User ID</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. usuario"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise Progress - Field User ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1947793662 - Field 3021697414 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User Security ID</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. seguridad usuario"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table DOJ Exercise Progress - Field User Security ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 203676905 - NamedType 1193721408" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The exercise %1 has no practice page. Find the page with the search icon (Alt+Q), using the exercise statement and its Microsoft Learn lesson.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="El ejercicio %1 no tiene página de práctica. Busque la página con el icono de búsqueda (Alt+Q) a partir del enunciado del ejercicio y su lección de Microsoft Learn.", %1 = Exercise</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Dojo Mgt. - NamedType NoPracticePageErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 203676905 - NamedType 687436066" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This deletes your progress and your %1 points in all the exercises. The documents you posted stay in the company. Do you want to continue?</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Se eliminará su progreso y sus %1 puntos en todos los ejercicios. Los documentos que registró siguen en la empresa. ¿Desea continuar?", %1 = Number of points</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Dojo Mgt. - NamedType ResetProgressQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 2556322275" size-unit="char" translate="yes" xml:space="preserve">
+          <source>In the journal line use Document Type Payment, Account Type Customer and the customer number. Then choose Apply Entries, select the invoice and choose Set Applies-to ID before you post.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En la línea del diario use Tipo documento Pago, Tipo mov. Cliente y el número de cliente. Después elija Liquidar movs., seleccione la factura y pulse Marcar id. de liquidación antes de registrar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ApplyCustomerPaymentHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 638120686" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A customer pays an open invoice. Post the payment in the cash receipt journal and apply it to the invoice so that both entries are closed.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Un cliente paga una factura pendiente. Registre el cobro en el diario de cobros y liquídelo contra la factura para que ambos movimientos queden cerrados."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ApplyCustomerPaymentTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 192432255" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the posted sales invoice, choose the arrow next to Correct and then Cancel.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abra la factura de venta registrada, elija la flecha junto a Corregir y después Cancelar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CancelPostedInvoiceHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 561054282" size-unit="char" translate="yes" xml:space="preserve">
+          <source>An invoice was posted by mistake and the customer has not paid it. Cancel it so that Business Central posts the corrective credit memo for you. The practice page only shows invoices that are still open.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Se registró una factura por error y el cliente no la ha pagado. Cancélela para que Business Central registre por usted el abono corrector. La página de práctica solo muestra las facturas que siguen pendientes."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CancelPostedInvoiceTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 3805107492" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the Accounting Periods page choose Close Year. If there is no next fiscal year yet, create it first with Create Year.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En la página Periodos contables elija Fijar cierre. Si aún no existe el ejercicio siguiente, créelo antes con Crear ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CloseFiscalYearHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 2901554221" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Close the oldest open fiscal year in the accounting periods, so that nobody can change its periods any more.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cierre el ejercicio contable abierto más antiguo en los periodos contables, para que nadie pueda modificar ya sus periodos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CloseFiscalYearTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 930194605" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run the batch job from its link on the practice step. Choose a general journal batch without a balancing account, a document number and the retained earnings account of your chart of accounts. With an additional reporting currency the entries are posted directly.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecute el proceso desde su enlace en el paso de práctica. Elija una sección de diario sin contrapartida, un número de documento y la cuenta de resultados de su plan de cuentas. Con divisa adicional de informe, los movimientos se registran directamente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CloseIncomeStatementHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 3921067428" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Transfer the result of a closed fiscal year to the balance sheet with the Close Income Statement batch job. If it leaves lines in the general journal, post them.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Traspase el resultado de un ejercicio cerrado al balance con el proceso Cerrar balance de ingresos. Si deja líneas en el diario general, regístrelas."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CloseIncomeStatementTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 3078806573" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the Customers page choose New and pick a customer template. The template fills the posting groups and the payment terms for you.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En la página Clientes elija Nuevo y seleccione una plantilla de cliente. La plantilla rellena por usted los grupos contables y los términos de pago."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CreateCustomerHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 2235991332" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a new customer that is ready to invoice: give it a name, an address and a city, and make sure it has a general business posting group, a customer posting group and payment terms.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cree un cliente nuevo listo para facturar: póngale nombre, dirección y población, y compruebe que tiene grupo contable de negocio, grupo contable de cliente y términos de pago."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CreateCustomerTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 2534027422" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the Items page choose New and pick an item template. Then fill in the Unit Price on the Prices &amp; Sales FastTab.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En la página Productos elija Nuevo y seleccione una plantilla de producto. Después rellene el Precio venta en la ficha desplegable Precios y ventas."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CreateItemHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 3033414323" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a new item you can sell: give it a description, a base unit of measure and a unit price, and make sure it has a general product posting group and an inventory posting group.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cree un producto nuevo que se pueda vender: póngale descripción, unidad de medida base y precio de venta, y compruebe que tiene grupo contable de producto y grupo contable de inventario."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CreateItemTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 890495157" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the Vendors page choose New and pick a vendor template. The posting groups are on the Invoicing FastTab and the payment terms on the Payments FastTab.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En la página Proveedores elija Nuevo y seleccione una plantilla de proveedor. Los grupos contables están en la ficha desplegable Facturación y los términos de pago en Pagos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CreateVendorHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1663532796" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a new vendor you can buy from: give it a name, and make sure it has a general business posting group, a vendor posting group and payment terms.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cree un proveedor nuevo al que se pueda comprar: póngale nombre y compruebe que tiene grupo contable de negocio, grupo contable de proveedor y términos de pago."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType CreateVendorTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1433904963" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the sales credit memo choose Apply Entries, select the invoice and choose Set Applies-to ID, and then post it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En el abono de venta elija Liquidar movs., seleccione la factura y pulse Marcar id. de liquidación, y después regístrelo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType PostAppliedCreditMemoHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 4019164686" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A customer returns part of an invoice. Post a sales credit memo and apply it to the posted invoice, so that the credit memo entry is closed. If your country version asks for it, also write the invoice in Corrected Invoice No.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Un cliente devuelve parte de una factura. Registre un abono de venta y liquídelo contra la factura registrada, de modo que el movimiento del abono quede cerrado. Si su versión local lo pide, indique también la factura en Nº factura corregida."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType PostAppliedCreditMemoTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 2312064971" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the Purchase Invoices page choose New, fill in the vendor and the Vendor Invoice No., add a line of type Item and choose Post.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En la página Facturas de compra elija Nuevo, rellene el proveedor y el Nº factura proveedor, añada una línea de tipo Producto y elija Registrar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType PostPurchaseInvoiceHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1710669158" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Buy an item from a vendor with a purchase invoice and post it. Write the number of the vendor invoice and add at least one item line.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Compre un producto a un proveedor con una factura de compra y regístrela. Escriba el número de la factura del proveedor y añada al menos una línea de producto."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType PostPurchaseInvoiceTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 2757502902" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the Sales Invoices page choose New, fill in the customer, add a line of type Item with a quantity, and choose Post.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En la página Facturas de venta elija Nuevo, rellene el cliente, añada una línea de tipo Producto con cantidad y elija Registrar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType PostSalesInvoiceHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 3902925563" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sell an item to a customer with a sales invoice and post it. The invoice must have at least one item line with an amount.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Venda un producto a un cliente con una factura de venta y regístrela. La factura debe tener al menos una línea de producto con importe."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType PostSalesInvoiceTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 3276364177" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fill in the receivables account of the new group, then open a customer from the second practice link and change its customer posting group on the Invoicing FastTab.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Rellene la cuenta de clientes del grupo nuevo y después abra un cliente desde el segundo enlace de práctica y cambie su grupo registro cliente en la ficha desplegable Facturación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType SetUpCustomerPostingGroupHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 3684882584" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a customer posting group with its receivables account, and assign it to a customer.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cree un grupo contable de cliente con su cuenta de clientes y asígnelo a un cliente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType SetUpCustomerPostingGroupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 2482940740" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create the group, keep it selected and choose Setup to add a line with your general business posting group and the accounts. The second practice link opens the General Posting Setup page.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cree el grupo, déjelo seleccionado y elija Configur. para añadir una línea con su grupo contable de negocio y las cuentas. El segundo enlace de práctica abre la configuración de grupos contables."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType SetUpGenPostingHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 3001171725" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Your company starts selling a new kind of product. Create a general product posting group and its general posting setup with the sales, purchase and cost of goods sold accounts.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Su empresa empieza a vender un nuevo tipo de producto. Cree un grupo contable de producto y su configuración contable con las cuentas de ventas, de compras y de variación de existencias."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType SetUpGenPostingTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 4246672929" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose New, pick a business and a product posting group without a line yet, and fill in the VAT percentage and the sales and purchase VAT accounts.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Elija Nuevo, seleccione un grupo de negocio y uno de producto que aún no tengan línea, y rellene el porcentaje de IVA y las cuentas de IVA por pagar y acreditable."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType SetUpVATPostingHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 4276130312" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add a new VAT posting setup combination with a VAT percentage, a sales VAT account and a purchase VAT account. Use a VAT product posting group that has no line yet for your business group, or create one first with the second practice link.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Añada una nueva combinación de configuración de IVA con un porcentaje de IVA, una cuenta de IVA por pagar y una cuenta de IVA acreditable. Use un grupo de IVA de producto que aún no tenga línea para su grupo de negocio, o cree uno antes con el segundo enlace de práctica."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType SetUpVATPostingTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1109550863" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the sales order choose Post and then Ship and Invoice. You can also ship first and invoice later.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En el pedido de venta elija Registrar y después Enviar y facturar. También puede enviar primero y facturar después."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ShipAndInvoiceOrderHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1391318650" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a sales order, ship the items and invoice the order. The Dojo looks for the shipment and the invoice of the same order.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cree un pedido de venta, envíe los productos y facture el pedido. El Dojo busca el envío y la factura del mismo pedido."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ShipAndInvoiceOrderTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1143376273" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It is applied to an invoice</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Está liquidado contra una factura"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType AppliedToInvoiceTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1273497865" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It is assigned to a customer</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Está asignado a un cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType AssignedToCustomerTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3102264052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted the closing entries of the income statement</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado los movimientos de cierre de resultados"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType ClosingEntriesPostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3031176973" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A corrective credit memo was posted</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Se ha registrado el abono corrector"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType CorrectiveCreditMemoTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 669704546" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a sales credit memo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado un abono de venta"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType CreditMemoPostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3513987192" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You created a customer</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha creado un cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType CustomerCreatedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2179671317" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You created a customer posting group</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha creado un grupo contable de cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType CustomerPostingGroupCreatedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 506330370" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Its customer entry is closed</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Su movimiento de cliente está cerrado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType EntryClosedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2486793185" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You closed a fiscal year</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha cerrado un ejercicio contable"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType FiscalYearClosedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3669438643" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a general posting setup line</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene una línea de configuración de grupos contables"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType GeneralPostingSetupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1219666854" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You created a general product posting group</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha creado un grupo contable de producto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType GenProdPostingGroupCreatedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2269746344" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has an address and a city</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene dirección y población"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasAddressTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1268033138" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has an amount</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene importe"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasAmountTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2006623860" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a base unit of measure</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene unidad de medida base"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasBaseUnitOfMeasureTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2767571083" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a customer posting group</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene grupo contable de cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasCustomerPostingGroupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1681288720" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a description</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene descripción"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasDescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1225606687" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a general business posting group</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene grupo contable de negocio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasGenBusPostingGroupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 639283236" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a general product posting group</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene grupo contable de producto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasGenProdPostingGroupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1801707697" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has an inventory posting group</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene grupo contable de inventario"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasInventoryPostingGroupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2657213139" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has an item line</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene una línea de producto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasItemLineTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1217904095" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a name</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene nombre"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasNameTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1017160663" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has payment terms</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene términos de pago"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasPaymentTermsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3716751795" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a unit price</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene precio de venta"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasUnitPriceTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 4125356533" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a value in %1</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene valor en %1", %1 = Field caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasValueLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1928513603" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a vendor posting group</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene grupo contable de proveedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasVendorPostingGroupTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2115213278" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You cancelled a posted sales invoice</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha cancelado una factura de venta registrada"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType InvoiceCancelledTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1240424255" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You created an item</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha creado un producto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType ItemCreatedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3977316854" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No earlier fiscal year is still open</source>
+          <note from="Developer" annotates="general" priority="2">ESP="No queda abierto ningún ejercicio anterior"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType NoOlderOpenYearTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2886102258" size-unit="char" translate="yes" xml:space="preserve">
+          <source>They are dated on a closing date</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Llevan fecha de cierre"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType OnClosingDateTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2828854389" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You invoiced the same order</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha facturado el mismo pedido"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType OrderInvoicedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 4124972887" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You shipped a sales order</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha enviado un pedido de venta"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType OrderShippedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1263199933" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a customer payment</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado un cobro de cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType PaymentPostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 971733533" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a purchase invoice</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado una factura de compra"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType PurchaseInvoicePostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2317199860" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a sales invoice</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado una factura de venta"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType SalesInvoicePostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1467844616" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The setup has a value in %1</source>
+          <note from="Developer" annotates="general" priority="2">ESP="La configuración tiene valor en %1", %1 = Field caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType SetupHasValueLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2352346888" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You created a VAT posting setup combination</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha creado una combinación de configuración de IVA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType VATPostingSetupCreatedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1266414192" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You created a vendor</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha creado un proveedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType VendorCreatedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 988620027 - NamedType 1849095067" maxwidth="1024" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Learn how the Dojo works, load the exercises and start your first one.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Conozca cómo funciona el Dojo, cargue los ejercicios y empiece el primero."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Guided Experience - NamedType SetupDescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 988620027 - NamedType 3141485247" maxwidth="50" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set up Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Configurar Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Guided Experience - NamedType SetupShortTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 988620027 - NamedType 784599457" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set up the Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Configurar el Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Guided Experience - NamedType SetupTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 988620027 - NamedType 3854047626" maxwidth="1024" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Learn Business Central by doing: hands-on exercises checked on your data, with points and belts from white to black.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Aprenda Business Central haciendo: ejercicios prácticos comprobados sobre sus datos, con puntos y cinturones del blanco al negro."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Guided Experience - NamedType TrainDescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 988620027 - NamedType 1867482254" maxwidth="50" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo exercises</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejercicios del Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Guided Experience - NamedType TrainShortTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 988620027 - NamedType 1781159252" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Train in the Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Entrenar en el Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Guided Experience - NamedType TrainTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3038435593 - NamedType 450345902" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Don't show again</source>
+          <note from="Developer" annotates="general" priority="2">ESP="No volver a mostrar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Notifications - NamedType DontShowAgainTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3038435593 - NamedType 1619986081" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows your next exercise on the Dojo Exercises page and opens it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Muestra su siguiente ejercicio en la página Ejercicios del Dojo y lo abre."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Notifications - NamedType NextExerciseDescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3038435593 - NamedType 2603666820" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Your next exercise: %1. It gives %2 points towards the %3 belt.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Su siguiente ejercicio: %1. Da %2 puntos para el cinturón %3.", %1 = Exercise, %2 = Number of points, %3 = Belt in lowercase</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Notifications - NamedType NextExerciseMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3038435593 - NamedType 3800207738" maxwidth="128" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo: next exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Dojo: siguiente ejercicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Notifications - NamedType NextExerciseNameTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3038435593 - NamedType 4239663442" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start the Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Empezar el Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Notifications - NamedType StartDojoTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3038435593 - NamedType 3762788002" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Train now</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Entrenar ahora"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Notifications - NamedType TrainNowTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3038435593 - NamedType 516515952" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Suggests the setup wizard on the Dojo Exercises page when you have not started any exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Sugiere el asistente de configuración en la página Ejercicios del Dojo cuando aún no ha empezado ningún ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Notifications - NamedType WelcomeDescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3038435593 - NamedType 3329964877" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New to the Dojo? The setup wizard explains the belts and the points, and starts your first exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="¿Es nuevo en el Dojo? El asistente de configuración explica los cinturones y los puntos, y empieza su primer ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Notifications - NamedType WelcomeMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3038435593 - NamedType 3564088831" maxwidth="128" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo: first steps</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Dojo: primeros pasos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Notifications - NamedType WelcomeNameTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>My Belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Mi cinturón"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - NamedType 253066027" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All passed</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Todos superados"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - NamedType AllPassedTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - NamedType 3297721274" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No belt yet</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Aún sin cinturón"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - NamedType NoBeltTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - NamedType 4108859710" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 of %2</source>
+          <note from="Developer" annotates="general" priority="2">ESP="%1 de %2", %1 = Exercises passed, %2 = Total exercises</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - NamedType PassedLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - Control 2660470535 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies your highest belt. You earn a belt when you pass all its exercises and those of the lower belts.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica su cinturón más alto. Consigue un cinturón cuando supera todos sus ejercicios y los de los cinturones inferiores."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - Control BeltField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - Control 2660470535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cinturón"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - Control BeltField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - Control 1193960133 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the first exercise you have not passed yet. Choose it to start training.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el primer ejercicio que aún no ha superado. Púlselo para empezar a entrenar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - Control NextExerciseField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - Control 1193960133 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Next Exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Siguiente ejercicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - Control NextExerciseField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - Control 1247699558 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many exercises you passed out of the total.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuántos ejercicios superó del total."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - Control PassedField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - Control 1247699558 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exercises Passed</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejercicios superados"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - Control PassedField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - Control 217043711 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the points you earned in all the exercises.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica los puntos que ganó en todos los ejercicios."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - Control PointsField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3292867141 - Control 217043711 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Points</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Puntos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Belt FactBox - Control PointsField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 378250668 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Checks</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprobaciones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Check Part - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 378250668 - Control 3642454608 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies what the Dojo checked in your data: a tick when your data meets it, a cross when it does not.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica qué comprobó el Dojo en sus datos: un visto si sus datos lo cumplen, una cruz si no."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Check Part - Control CheckField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 378250668 - Control 3642454608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprobación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Check Part - Control CheckField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set Up the Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Configurar el Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - NamedType 3746834869" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Confirm that this is a demo environment without real data. The Dojo must not be used in a customer environment.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Confirme que este es un entorno de demostración sin datos reales. El Dojo no se debe usar en un entorno de cliente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - NamedType NotConfirmedErr</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - NamedType 2410739155" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 (production)</source>
+          <note from="Developer" annotates="general" priority="2">ESP="%1 (producción)", %1 = Environment name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - NamedType ProductionLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - NamedType 2331580393" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 (sandbox)</source>
+          <note from="Developer" annotates="general" priority="2">ESP="%1 (sandbox)", %1 = Environment name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - NamedType SandboxLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 203563005 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The exercises are grouped in five belts. Pass all the exercises of a belt, and those of the lower belts, to earn it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Los ejercicios se agrupan en cinco cinturones. Supere todos los ejercicios de un cinturón, y los de los cinturones inferiores, para conseguirlo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control BeltsHeader - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 203563005 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Belts and Points</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cinturones y puntos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control BeltsHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 4850412 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fiscal year close.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cierre del ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control BlackBelt - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 4850412 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Black Belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cinturón negro"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control BlackBelt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 366316848 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting groups and VAT setup.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Grupos contables y configuración de IVA."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control GreenBelt - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 366316848 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Green Belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cinturón verde"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control GreenBelt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 838891065 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payments, credit memos and applications.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cobros, abonos y liquidaciones."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control OrangeBelt - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 838891065 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Orange Belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cinturón naranja"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control OrangeBelt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 2944779603 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Each exercise gives 10 points in the white belt, 20 in the yellow one and so on up to 50 in the black one. Showing the hint halves them. You can check your work as many times as you need.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cada ejercicio da 10 puntos en el cinturón blanco, 20 en el amarillo y así hasta 50 en el negro. Mostrar la pista los reduce a la mitad. Puede comprobar su trabajo tantas veces como necesite."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control PointRules - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 2944779603 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Points</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Los puntos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control PointRules - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 2662117572 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customers, items and vendors.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Clientes, productos y proveedores."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control WhiteBelt - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 2662117572 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>White Belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cinturón blanco"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control WhiteBelt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 3057676901 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice and post sales and purchases.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Facturar y registrar ventas y compras."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control YellowBelt - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 3057676901 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Yellow Belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cinturón amarillo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control YellowBelt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 3563930462 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Dojo is designed for a Microsoft CDX demo tenant or another demo environment with the CRONUS company. The exercises post real documents, change posting setup and close fiscal years, and none of that can be undone. Never use the Dojo in a customer environment or with real company data.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="El Dojo está pensado para un tenant de demostración CDX de Microsoft u otro entorno de demostración con la empresa CRONUS. Los ejercicios registran documentos reales, cambian la configuración contable y cierran ejercicios contables, y nada de eso se puede deshacer. No use nunca el Dojo en un entorno de cliente ni con datos reales de una empresa."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control EnvironmentHeader - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 3563930462 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Train Only on a Demo Environment</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Entrene solo en un entorno de demostración"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control EnvironmentHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 2929741279 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the company where you are going to train.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la empresa donde va a entrenar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control CompanyField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 2929741279 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Company</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Empresa"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control CompanyField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 1500713470 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies that you are in a CDX or other demo environment, and not in a customer environment.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica que está en un entorno CDX u otro entorno de demostración, y no en un entorno de cliente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control DemoConfirmedField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 1500713470 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Demo environment</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Entorno de demostración"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control DemoConfirmedField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 1534501393 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Business Central environment where you are going to train.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el entorno de Business Central donde va a entrenar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control EnvironmentField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 1534501393 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Environment</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Entorno"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control EnvironmentField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 197703991 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the wizard banner.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el banner del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control MediaResourcesDone - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 3565160585 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose Finish to load the exercises. Type Dojo in the search to come back at any time.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Pulse Finalizar para cargar los ejercicios. Escriba Dojo en la búsqueda para volver cuando quiera."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control ThatsIt - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 3565160585 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>That's it!</source>
+          <note from="Developer" annotates="general" priority="2">ESP="¡Eso es todo!"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control ThatsIt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 327466540 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the first exercise you have not passed yet opens when you choose Finish.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si al pulsar Finalizar se abre el primer ejercicio que aún no ha superado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control StartFirstField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 327466540 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start the next exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Empezar el siguiente ejercicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control StartFirstField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 2390380970 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the wizard banner.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el banner del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control MediaResourcesStandard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 2080860199 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A dojo is a place where you train with your hands, not with theory. Each exercise is a real task in Business Central: you do it on your data and the Dojo checks the result in the tables. No code, no simulator.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Un dojo es un lugar donde se entrena con las manos, no con teoría. Cada ejercicio es una tarea real de Business Central: la hace sobre sus datos y el Dojo comprueba el resultado en las tablas. Sin código y sin simulador."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control WelcomeHeader - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 2080860199 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Welcome to the Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Bienvenido al Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control WelcomeHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 4145892848 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose Next to check that this is the right environment for training.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Pulse Siguiente para comprobar que este es el entorno adecuado para entrenar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control WelcomeLetsGo - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Control 4145892848 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Let's go!</source>
+          <note from="Developer" annotates="general" priority="2">ESP="¡Vamos!"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Control WelcomeLetsGo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Action 2438272767 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Go to the previous step.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Va al paso anterior."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Action ActionBack - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Action 2438272767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Back</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Atrás"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Action ActionBack - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Action 3259912055 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Load the exercises and close.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Carga los ejercicios y cierra."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Action ActionFinish - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Action 3259912055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finish</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Finalizar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Action ActionFinish - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Action 914282563 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Go to the next step.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Va al paso siguiente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Action ActionNext - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1795454101 - Action 914282563 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Next</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Siguiente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Dojo Setup Wizard - Action ActionNext - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>About exercise details</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Acerca de los detalles del ejercicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Read what the exercise asks for and where to practise it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Lea qué pide el ejercicio y dónde practicarlo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo Exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejercicio del Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2">ESP="General"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Control 832572129 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies what you must do in Business Central to pass the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica qué debe hacer en Business Central para superar el ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Control StatementField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Control 832572129 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Statement</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Enunciado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Control StatementField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Control 3538179643 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>My Progress</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Mi progreso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Control MyProgress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Control 1221835461 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Where to practise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Dónde practicar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Control Practice - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Control 1221835461 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The practice page is where you do the exercise. The Microsoft Learn lesson explains the theory first.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="La página de práctica es donde hace el ejercicio. La lección de Microsoft Learn explica antes la teoría."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Control Practice - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Control 1221835461 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Practice</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Práctica"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Control Practice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Action 4063422026 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Action Dojo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Action 243741752 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the Microsoft Learn lesson that explains the theory behind the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abre la lección de Microsoft Learn que explica la teoría del ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Action OpenLesson - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Action 243741752 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Lesson</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abrir lección"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Action OpenLesson - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Action 2509634816 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the Business Central page where you do the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abre la página de Business Central donde se hace el ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Action OpenPracticePage - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Action 2509634816 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Practice Page</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abrir página de práctica"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Action OpenPracticePage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Action 4099657739 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do the exercise step by step: read the statement, practise in Business Central and check your result.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Hace el ejercicio paso a paso: lea el enunciado, practique en Business Central y compruebe su resultado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Action TrainWithWizard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Action 4099657739 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Train Step by Step</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Entrenar paso a paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Action TrainWithWizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3648791269 - Action 3383493608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Inicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Card - Action Category_Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>About the Dojo exercises</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Acerca de los ejercicios del Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Each exercise is a real task in Business Central. Do it on your data and the Dojo checks the result in the tables. Pass all the exercises of a belt to earn it, from white to black. **Train Step by Step** opens the selected exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cada ejercicio es una tarea real de Business Central. Hágala sobre sus datos y el Dojo comprueba el resultado en las tablas. Supere todos los ejercicios de un cinturón para conseguirlo, del blanco al negro. **Entrenar paso a paso** abre el ejercicio seleccionado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo Exercises</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejercicios del Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - NamedType 652818156" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You have passed all the exercises. Well done, black belt!</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha superado todos los ejercicios. ¡Bien hecho, cinturón negro!"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - NamedType AllPassedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Control 460616414 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Your belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Su cinturón"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Control BeltFactBox - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Control 460616414 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Your belt, your points and the exercises you have passed. Showing a hint halves the points of an exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Su cinturón, sus puntos y los ejercicios que ha superado. Mostrar una pista reduce a la mitad los puntos de un ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Control BeltFactBox - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 4063422026 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action Dojo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 956600763 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the first exercise you have not passed yet.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abre el primer ejercicio que aún no ha superado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action ContinueTraining - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 956600763 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continue Training</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Continuar entrenamiento"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action ContinueTraining - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 243741752 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the Microsoft Learn lesson that explains the theory behind the selected exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abre la lección de Microsoft Learn que explica la teoría del ejercicio seleccionado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action OpenLesson - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 243741752 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Lesson</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abrir lección"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action OpenLesson - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 4099657739 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start here</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Empiece aquí"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action TrainWithWizard - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 4099657739 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do the selected exercise step by step: read the statement, practise in Business Central and check your result.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Hace el ejercicio seleccionado paso a paso: lea el enunciado, practique en Business Central y compruebe su resultado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action TrainWithWizard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 4099657739 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The wizard shows the statement, opens the page where you practise and checks your result.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="El asistente muestra el enunciado, abre la página donde practicar y comprueba su resultado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action TrainWithWizard - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 4099657739 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Train Step by Step</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Entrenar paso a paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action TrainWithWizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 2672556262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Results</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Resultados"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action Results - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 428532484 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete your progress and your points in all the exercises to start the Dojo again. The documents you posted stay in the company.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Elimina su progreso y sus puntos en todos los ejercicios para empezar de nuevo el Dojo. Los documentos que registró siguen en la empresa."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action ResetProgress - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 428532484 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reset My Progress</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Reiniciar mi progreso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action ResetProgress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 3383493608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Inicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action Category_Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1911950831 - Action 2805238319 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Results</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Resultados"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise List - Action Category_Results - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo Exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejercicio del Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 3007542171" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You earned the %1 belt!</source>
+          <note from="Developer" annotates="general" priority="2">ESP="¡Ha conseguido el cinturón %1!", %1 = Belt in lowercase</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType NewBeltLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 371878344" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the Microsoft Learn lesson</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abrir la lección de Microsoft Learn"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType OpenLessonTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 1163707738" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the practice page: %1</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abrir la página de práctica: %1", %1 = Page caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType OpenPracticePageLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 2694448426" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the second practice page: %1</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abrir la segunda página de práctica: %1", %1 = Page caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType OpenSecondPracticePageLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 2605192048" size-unit="char" translate="yes" xml:space="preserve">
+          <source>+%1 points. Your total is %2 points.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="+%1 puntos. Su total es de %2 puntos.", %1 = Points of the exercise, %2 = Total points</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType PointsEarnedLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 2554435183" size-unit="char" translate="yes" xml:space="preserve">
+          <source>+%1 points (hint used). Your total is %2 points.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="+%1 puntos (pista usada). Su total es de %2 puntos.", %1 = Points of the exercise, %2 = Total points</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType PointsEarnedWithHintLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 1832143599" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 points, %2 belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="%1 puntos, cinturón %2", %1 = Number of points, %2 = Belt in lowercase</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType RewardLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 2518981824" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 points (hint used), %2 belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="%1 puntos (pista usada), cinturón %2", %1 = Number of points, %2 = Belt in lowercase</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType RewardWithHintLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 4056556290" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run the batch job: %1</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecutar el proceso: %1", %1 = Report caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType RunPracticeReportLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 2489052074" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The hint halves the points of this exercise. Do you want to see it?</source>
+          <note from="Developer" annotates="general" priority="2">ESP="La pista reduce a la mitad los puntos de este ejercicio. ¿Desea verla?"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType ShowHintQst</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - NamedType 1130787644" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show a hint (halves the points)</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Mostrar una pista (reduce los puntos a la mitad)"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - NamedType ShowHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2445534312 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Hint</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Pista"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control HintGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 1159627291 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies where to click in Business Central to do the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica dónde hacer clic en Business Central para hacer el ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control HintField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 240988096 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the practice page, do the exercise and come back here with the Back arrow of each page. Then choose Check My Work. You can close this wizard and continue later: the clock keeps running.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abra la página de práctica, haga el ejercicio y vuelva aquí con la flecha Atrás de cada página. Después pulse Comprobar mi trabajo. Puede cerrar este asistente y continuar más tarde: el reloj sigue en marcha."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PracticeHeader - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 240988096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Practise in Business Central</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Practique en Business Central"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PracticeHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 864021350 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the page where you do the exercise. Choose it to open it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la página donde se hace el ejercicio. Púlsela para abrirla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PracticePageField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 425399570 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the points the exercise gives and its belt.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica los puntos que da el ejercicio y su cinturón."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PracticeRewardField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 425399570 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reward</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Recompensa"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PracticeRewardField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 1140852944 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies what you must do in Business Central to pass the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica qué debe hacer en Business Central para superar el ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PracticeStatementField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 1140852944 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Statement</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Enunciado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PracticeStatementField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 4232137073 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the batch job that the exercise runs. Choose it to run it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el proceso que ejecuta el ejercicio. Púlselo para ejecutarlo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PracticeReportField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2678745654 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a second page that the exercise needs. Choose it to open it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica una segunda página que necesita el ejercicio. Púlsela para abrirla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control SecondPracticePageField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 4276766510 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a hint about where to click. Showing it halves the points of the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica una pista sobre dónde hacer clic. Mostrarla reduce a la mitad los puntos del ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control ShowHintField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 3723077482 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You have passed all the exercises of the Dojo. Congratulations, black belt!</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha superado todos los ejercicios del Dojo. ¡Enhorabuena, cinturón negro!"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control AllDoneGroup - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 3723077482 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo Completed</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Dojo completado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control AllDoneGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 3493770575 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>What the Dojo Checked</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Qué ha comprobado el Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control Checks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2969403488 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Nuevo cinturón"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control NewBeltGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2980937027 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the belt you have just earned.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el cinturón que acaba de conseguir."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control NewBeltField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2548041646 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Some checks failed. Fix the items marked with a cross on the practice page and choose Check My Work again.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Algunas comprobaciones han fallado. Corrija en la página de práctica los puntos marcados con una cruz y pulse de nuevo Comprobar mi trabajo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control NotYetHeader - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2548041646 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Not Yet</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Todavía no"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control NotYetHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2453471886 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the page where you do the exercise. Choose it to open it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la página donde se hace el ejercicio. Púlsela para abrirla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control RetryPracticePageField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2347282579 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the next exercise you have not passed yet opens when you choose Finish.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si al pulsar Finalizar se abre el siguiente ejercicio que aún no ha superado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control OpenNextField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2347282579 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the next exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abrir el siguiente ejercicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control OpenNextField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 1656768385 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Your data meets every check of the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Sus datos cumplen todas las comprobaciones del ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PassedHeader - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 1656768385 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Well done!</source>
+          <note from="Developer" annotates="general" priority="2">ESP="¡Bien hecho!"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PassedHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 607068088 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the points you earned in the exercise and your total.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica los puntos que ganó en el ejercicio y su total."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PointsEarnedField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 607068088 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Points Earned</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Puntos ganados"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control PointsEarnedField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2390380970 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the wizard banner.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el banner del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control MediaResourcesStandard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 1711604114 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New to this task? The Microsoft Learn lesson explains the theory in a few minutes.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="¿Es nueva para usted esta tarea? La lección de Microsoft Learn explica la teoría en pocos minutos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control LearnFirst - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 1711604114 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Learn First</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Aprenda primero"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control LearnFirst - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2347158654 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Microsoft Learn lesson of the exercise. Choose it to open it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la lección de Microsoft Learn del ejercicio. Púlsela para abrirla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control LessonField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 293862798 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Read the statement. When you choose Next, the Dojo starts the clock: only the records you create or change from that moment count.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Lea el enunciado. Al pulsar Siguiente, el Dojo pone el reloj en marcha: solo cuentan los registros que cree o modifique desde ese momento."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control StatementHeader - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 293862798 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Your Exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Su ejercicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control StatementHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2923225207 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the points the exercise gives and its belt.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica los puntos que da el ejercicio y su cinturón."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control RewardField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 2923225207 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reward</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Recompensa"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control RewardField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 832572129 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies what you must do in Business Central to pass the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica qué debe hacer en Business Central para superar el ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control StatementField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Control 832572129 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Statement</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Enunciado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Control StatementField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Action 2438272767 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Go to the previous step.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Va al paso anterior."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Action ActionBack - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Action 2438272767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Back</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Atrás"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Action ActionBack - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Action 3711589052 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check the result of the exercise in your data and score it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprueba el resultado del ejercicio en sus datos y lo puntúa."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Action ActionCheck - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Action 3711589052 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check My Work</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprobar mi trabajo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Action ActionCheck - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Action 3259912055 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Close the exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cierra el ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Action ActionFinish - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Action 3259912055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finish</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Finalizar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Action ActionFinish - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Action 914282563 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start the exercise and go to the practice step.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Empieza el ejercicio y va al paso de práctica."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Action ActionNext - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1618788152 - Action 914282563 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Next</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Siguiente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DOJ Exercise Wizard - Action ActionNext - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1622975895 - Action 1395869246 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Open the Dojo exercises: hands-on Business Central training with belts and points.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abre los ejercicios del Dojo: formación práctica de Business Central con cinturones y puntos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension DOJ Business Manager RC - Action DOJDojoExercises - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1622975895 - Action 1395869246 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension DOJ Business Manager RC - Action DOJDojoExercises - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1622975895 - Action 9349873 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Train in Business Central with hands-on exercises, belts and points.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Entrene en Business Central con ejercicios prácticos, cinturones y puntos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension DOJ Business Manager RC - Action DOJDojo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1622975895 - Action 9349873 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension DOJ Business Manager RC - Action DOJDojo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1622975895 - Action 1757341680 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Open the list of exercises, your belt and your points.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Abre la lista de ejercicios, su cinturón y sus puntos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension DOJ Business Manager RC - Action DOJExercises - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1622975895 - Action 1757341680 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Dojo Exercises</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejercicios del Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension DOJ Business Manager RC - Action DOJExercises - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1622975895 - Action 606548460 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Learn how the Dojo works and start your first exercise.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Conozca cómo funciona el Dojo y empiece su primer ejercicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension DOJ Business Manager RC - Action DOJSetUpDojo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1622975895 - Action 606548460 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Set Up the Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Configurar el Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension DOJ Business Manager RC - Action DOJSetUpDojo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3409578922 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Belt</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cinturón"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Belt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3409578922 - EnumValue 2095919705 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Black</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Negro"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Belt - EnumValue Black - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3409578922 - EnumValue 2899644277 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Green</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Verde"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Belt - EnumValue Green - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3409578922 - EnumValue 2722998844 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Orange</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Naranja"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Belt - EnumValue Orange - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3409578922 - EnumValue 128824673 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>White</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Blanco"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Belt - EnumValue White - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3409578922 - EnumValue 2012424656 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Yellow</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Amarillo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Belt - EnumValue Yellow - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exercise</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejercicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 16701982 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply a customer payment</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidar un cobro de cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Apply Customer Payment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 2095438562 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancel a posted sales invoice</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cancelar una factura de venta registrada"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Cancel Posted Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 4043065733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Close a fiscal year</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cerrar un ejercicio contable"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Close Fiscal Year - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 240315740 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Close the income statement</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Cerrar las cuentas de resultados"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Close Income Statement - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 1613189964 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a customer</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Crear un cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Create Customer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 1410115443 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create an item</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Crear un producto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Create Item - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 3658907060 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a vendor</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Crear un proveedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Create Vendor - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 1025183022 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post a credit memo applied to an invoice</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Registrar un abono liquidado contra una factura"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Post Applied Credit Memo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 2913408606 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post a purchase invoice</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Registrar una factura de compra"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Post Purchase Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 3694831011 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post a sales invoice</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Registrar una factura de venta"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Post Sales Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 2541662832 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set up and assign a customer posting group</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Configurar y asignar un grupo contable de cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Set Up Customer Posting Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 817101855 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set up a general posting group</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Configurar un grupo contable de producto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Set Up Gen. Posting - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 1833270696 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set up a VAT posting combination</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Configurar una combinación de IVA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Set Up VAT Posting - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 3023304906 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ship and invoice a sales order</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Enviar y facturar un pedido de venta"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Ship and Invoice Order - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1121652229 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exercise Status</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Estado del ejercicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1121652229 - EnumValue 1090713286 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>In Progress</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En curso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise Status - EnumValue In Progress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1121652229 - EnumValue 2464456424 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Not Started</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Sin empezar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise Status - EnumValue Not Started - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1121652229 - EnumValue 1353916356 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Passed</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Superado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise Status - EnumValue Passed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="EnumExtension 2407064913 - EnumValue 610797873 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Enum 1150498218">
+          <source>Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">EnumExtension DOJ Assisted Setup Group - EnumValue DOJ Dojo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 610797873 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dojo</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Dojo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet DOJ Dojo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 1804709382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Receive a purchase order in two parts</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Recibir un pedido de compra en dos veces"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Receive Order in Two Parts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 2149473494 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pay a vendor invoice</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Pagar una factura de proveedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Apply Vendor Payment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 831558131 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reconcile a bank account</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Conciliar una cuenta bancaria"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Reconcile Bank Account - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 759561551 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Make a dimension mandatory</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Hacer obligatoria una dimensión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Make Dimension Mandatory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 80452985 - EnumValue 760330546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post the VAT settlement</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Registrar la liquidación de IVA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DOJ Exercise - EnumValue Post VAT Settlement - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 426131984" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A delivery arrives incomplete. Receive part of a purchase order, receive the rest later and invoice the same order.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Una entrega llega incompleta. Reciba parte de un pedido de compra, reciba el resto más tarde y facture el mismo pedido."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ReceiveInTwoPartsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 2047037305" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the purchase order set Qty. to Receive below the quantity and post only the receipt. Post the second receipt and then the invoice, with the Vendor Invoice No. filled in.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En el pedido de compra ponga una Cantidad a recibir menor que la cantidad y registre solo la recepción. Registre la segunda recepción y después la factura, con el Nº factura proveedor relleno."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ReceiveInTwoPartsHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1668766262" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pay an open vendor invoice. Post the payment in the payment journal and apply it to the invoice so that both entries are closed.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Pague una factura de proveedor pendiente. Registre el pago en el diario de pagos y liquídelo contra la factura para que ambos movimientos queden cerrados."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ApplyVendorPaymentTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 4030825083" size-unit="char" translate="yes" xml:space="preserve">
+          <source>In the journal line use Document Type Payment, Account Type Vendor and the vendor number. Then choose Apply Entries, select the invoice and choose Set Applies-to ID before you post.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En la línea del diario use Tipo documento Pago, Tipo mov. Proveedor y el número de proveedor. Después elija Liquidar movs., seleccione la factura y pulse Marcar id. de liquidación antes de registrar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ApplyVendorPaymentHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1505807691" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reconcile a bank account: enter the statement date and ending balance, match at least one statement line with a bank ledger entry and post the reconciliation.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Concilie una cuenta bancaria: indique la fecha y el saldo final del extracto, relacione al menos una línea del extracto con un movimiento de banco y registre la conciliación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ReconcileBankAccountTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 207586086" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the Bank Account Reconciliations page choose New, pick the bank account, choose Suggest Lines, match the lines until the difference is zero and choose Post.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En la página Conciliaciones bancarias elija Nuevo, seleccione el banco, elija Proponer líneas, relacione las líneas hasta que la diferencia sea cero y elija Registrar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType ReconcileBankAccountHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 286167415" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No sale to a customer may be posted without a dimension value. Set a default dimension with mandatory value on the customer, and post a sales invoice to that customer.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ninguna venta a un cliente puede registrarse sin un valor de dimensión. Configure en el cliente una dimensión predeterminada con valor obligatorio y registre una factura de venta a ese cliente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType MakeDimensionMandatoryTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1523132338" size-unit="char" translate="yes" xml:space="preserve">
+          <source>On the customer card choose Dimensions, add a line with Value Posting set to Code Mandatory, and then fill in the dimension value on the sales invoice before you post it.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="En la ficha del cliente elija Dimensiones, añada una línea con Registro valor en Código obligatorio y rellene el valor de la dimensión en la factura de venta antes de registrarla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType MakeDimensionMandatoryHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 1091096074" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The VAT period is over. Calculate and post the VAT settlement, so that the open VAT entries are closed against the settlement account.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha terminado el periodo de IVA. Calcule y registre la liquidación de IVA para que los movimientos de IVA pendientes se cierren contra la cuenta de liquidación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType PostVATSettlementTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 917906520 - NamedType 3994640959" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run the batch job from its link on the practice step. Fill in the dates, the document number and the settlement account, and turn on Post. Without Post it only prints a test report.</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecute el proceso desde su enlace en el paso de práctica. Rellene las fechas, el número de documento y la cuenta de liquidación, y active Registrar. Sin Registrar solo imprime un informe de prueba."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Catalog - NamedType PostVATSettlementHintTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3110339291" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You received a purchase order</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha recibido un pedido de compra"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType OrderReceivedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2760756360" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It was received in two or more parts</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Se ha recibido en dos o más veces"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType ReceivedInPartsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1448638545" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a vendor payment</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado un pago a proveedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType VendorPaymentPostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1127591102" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Its vendor entry is closed</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Su movimiento de proveedor está cerrado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType VendorEntryClosedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 64436300" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a bank account reconciliation</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado una conciliación bancaria"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType BankReconciliationPostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 2085885234" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It has a statement line matched with a bank ledger entry</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Tiene una línea de extracto relacionada con un movimiento de banco"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType HasMatchedLineTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3520593409" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You made a dimension mandatory for a customer</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha hecho obligatoria una dimensión para un cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType MandatoryDimensionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3965896650" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a sales invoice to that customer</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado una factura de venta a ese cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType InvoiceForCustomerTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1618295037" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The invoice has a value for that dimension</source>
+          <note from="Developer" annotates="general" priority="2">ESP="La factura tiene un valor en esa dimensión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType InvoiceHasDimensionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 3694814097" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You posted a VAT settlement</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha registrado una liquidación de IVA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType VATSettlementPostedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1553271102 - NamedType 1929652934" size-unit="char" translate="yes" xml:space="preserve">
+          <source>It settled VAT entries</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Ha liquidado movimientos de IVA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit DOJ Exercise Checks - NamedType VATEntriesSettledTxt</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
